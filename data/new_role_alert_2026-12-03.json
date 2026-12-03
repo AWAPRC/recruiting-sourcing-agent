@@ -1,0 +1,2244 @@
+{
+  "new_roles": [
+    {
+      "_id": "376c371a47bc",
+      "type": {
+        "id": "partTime",
+        "name": "Part-Time"
+      },
+      "state": "published",
+      "name": "Adolescent Mental Health Technician (Part-Time Mornings)",
+      "friendly_id": "376c371a47bc-adolescent-mental-health-technician-part-time-mornings",
+      "experience": null,
+      "location": {
+        "country": {
+          "name": "United States",
+          "id": "US"
+        },
+        "state": {
+          "id": "FL",
+          "name": "Florida"
+        },
+        "city": "Davie",
+        "is_remote": false,
+        "streetAddress": {
+          "location": "4900 S University Dr, Davie, FL 33328, USA",
+          "components": [
+            {
+              "long_name": "4900",
+              "short_name": "4900",
+              "types": [
+                "street_number"
+              ]
+            },
+            {
+              "long_name": "South University Drive",
+              "short_name": "S University Dr",
+              "types": [
+                "route"
+              ]
+            },
+            {
+              "long_name": "Davie",
+              "short_name": "Davie",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Broward County",
+              "short_name": "Broward County",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Florida",
+              "short_name": "FL",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "United States",
+              "short_name": "US",
+              "types": [
+                "country",
+                "political"
+              ]
+            },
+            {
+              "long_name": "33328",
+              "short_name": "33328",
+              "types": [
+                "postal_code"
+              ]
+            },
+            {
+              "long_name": "3808",
+              "short_name": "3808",
+              "types": [
+                "postal_code_suffix"
+              ]
+            }
+          ],
+          "lat": 26.0605813,
+          "lng": -80.2514295,
+          "custom": ""
+        },
+        "id": "ba5ba24ca445",
+        "name": "Davie, FL"
+      },
+      "education": null,
+      "department": "Adolescent Wellness Academy - Davie",
+      "requisition_id": "AWA-DAV-WC-12022026",
+      "description": "<h1>Adolescent Mental Health Technician (Part-Time Mornings)</h1>\n<p><strong>On Site | Davie, FL | Part-Time | Monday to Friday, 8:30 AM to 12:00 PM | $19/hour</strong></p>\n<h3>About the Role</h3>\n<p>You set the tone for every teen's day. As our morning Adolescent Mental Health Technician (Wellness Coordinator) at Adolescent Wellness Academy (AWA) in Davie, you open the program, get clients checked in and ready for their day, prep new intakes, and support teens and families with warmth, structure, and calm. You work side by side with our clinical and operations teams in our adolescent PHP and IOP program, so therapists can focus on therapy. This is a great fit for pre-clinical students, teachers, coaches, mentors, and anyone ready to start a career in behavioral health.</p>\n<p><strong>Backgrounds that translate well:</strong> Education · Teaching or Tutoring · Coaching · Mentoring · Youth Work · Camp Counseling · Behavioral Health · Psychology or Counseling Students</p>\n<h3>What You'll Do</h3>\n<ul>\n<li>Open the program each morning: sign-in sheets, census, sign-out sheets, and program space prep</li>\n<li>Greet teens and families and keep check-in, transitions, and group start times on track</li>\n<li>Prepare for daily intakes so new clients and families feel welcomed and ready</li>\n<li>Collect and document UAs and client information accurately in the EMR</li>\n<li>Call caregivers and coordinate with clinical, admissions, and operations teams</li>\n<li>Monitor teens throughout the morning and redirect behavior with calm, compassionate boundaries</li>\n<li>Support de-escalation and alert clinical staff early when something seems off</li>\n<li>Keep the facility clean, stocked, organized, and safe</li>\n<li>Support teens with schoolwork and FLVS when needed</li>\n</ul>\n<h3>What We're Looking For</h3>\n<p><strong>Required</strong></p>\n<ul>\n<li>Available on site Monday to Friday, 8:30 AM to 12:00 PM; this schedule is fixed</li>\n<li>Experience working with teens or young adults in a school, coaching, mentoring, youth, or behavioral health setting</li>\n<li>Calm, adaptable, and accountable under pressure</li>\n<li>Quick learner who stays organized while juggling multiple tasks</li>\n<li>Confident on the phone with parents and with other departments</li>\n<li>Builds relationships with teens while holding healthy, professional boundaries</li>\n<li>Respects confidentiality and follows HIPAA guidelines</li>\n<li>High school diploma or GED; eligible for DCF and AHCA Level 2 background check and drug screen</li>\n</ul>\n<p><strong>Preferred</strong></p>\n<ul>\n<li>Enrolled in or completed a degree in psychology, counseling, social work, or education</li>\n<li>Tutoring or teaching experience</li>\n<li>Bilingual English and Spanish</li>\n</ul>\n<h3>What We Offer</h3>\n<ul>\n<li>$19/hour</li>\n<li>Paid training and growth through Dare to Grow</li>\n<li>A clear path into behavioral health alongside licensed clinicians</li>\n</ul>\n<p>AWA is an adolescent mental health organization operating PHP and IOP programs across South Florida and virtually. We Choose Kindness, Deliver Results, Dare to Grow, Spread Optimism, and Contribute to the Whole. If you want your mornings to make a real difference for teens and families, we want to meet you.</p>\n<p><strong>Learn More:</strong> <a href=\"https://adolescentwellnessacademy.com/\">Adolescent Wellness Academy</a></p>",
+      "category": null,
+      "application_form": {
+        "name": "required",
+        "headline": "optional",
+        "summary": "optional",
+        "profile_photo": "optional",
+        "address": "hidden",
+        "salary": "required",
+        "email_address": "required",
+        "phone_number": "required",
+        "resume": "required",
+        "work_history": "optional",
+        "education": "optional",
+        "cover_letter": "optional",
+        "preferred_location": "hidden",
+        "questionnaire_in_experience": true
+      },
+      "creator_id": "c33b51bf818d",
+      "creation_date": "2026-12-02T20:03:53.963Z",
+      "updated_date": "2026-12-02T20:04:29.678Z",
+      "all_users": [
+        "c33b51bf818d"
+      ],
+      "all_admins": [
+        "c33b51bf818d"
+      ],
+      "pipeline_id": "default",
+      "candidate_type": "all",
+      "tags": [
+        "awa davie",
+        "rubi"
+      ],
+      "org_type": "position",
+      "ai_scoring_enabled": false,
+      "salary": {
+        "from": 19,
+        "to": null,
+        "period": "Hourly",
+        "currency": "USD"
+      }
+    }
+  ],
+  "talent_pool": [
+    {
+      "_id": "e1a1252a894d",
+      "meta_id": "97f47a25dba6",
+      "creation_date": "2026-11-30T22:27:25.130Z",
+      "education": [
+        {
+          "school_name": "Sheridan Technical College, FL",
+          "field_of_study": "Licensed Practical Nurse",
+          "degree": "Licensed Practical Nurse"
+        },
+        {
+          "school_name": "Cosmetology - 1200 hours",
+          "field_of_study": "B.C.I.T. Medford, NJ",
+          "degree": "B.C.I.T. Medford, NJ"
+        }
+      ],
+      "email_address": "kyra.lemmon@gmail.com",
+      "followed_by": [],
+      "headline": "LPN @ Sincere Senior Living",
+      "initial": "K",
+      "name": "Kyra Lemmon",
+      "origin": "applied",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "6093467903",
+      "questionnaire": [
+        {
+          "body": "",
+          "text": "What type of position are you hoping to find, and what interests you about that work?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "76cfa759d5b3",
+          "response": "I am currently a nurse with a family background in mental health. So I am a big mental health advocate. Working in the field is my dream career."
+        },
+        {
+          "text": "What makes you interested in joining Adolescent Wellness Academy?",
+          "required": false,
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "b7f10fcd8cc7",
+          "body": "",
+          "response": "Working in the mental health field is my dream career"
+        },
+        {
+          "text": "What experience do you have supporting adolescents, families, or individuals receiving behavioral health services?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "c3f9bb6c2081",
+          "body": "",
+          "response": "Yes"
+        },
+        {
+          "text": "Is there anything specific you would like our People & Culture team to consider when reviewing your application?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "909357995c3d",
+          "body": "",
+          "response": "Advocating for mental health and helping those overcoming hurdles of life is in my heart"
+        }
+      ],
+      "resume": {
+        "file_name": "Kyra_Lemmon_Nursing_Resume-2.pdf?key=93531be4-c4bf-45ac-b6d6-9c652f51322b",
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/e1a1252a894d/resume",
+        "error": false,
+        "_id": "7d576adf16c7254f7b26575ff450cf05"
+      },
+      "source": {
+        "id": "portal",
+        "name": "Career Portal"
+      },
+      "stage": {
+        "id": "applied",
+        "name": "Applied",
+        "type": {
+          "id": "applied",
+          "name": "Applied",
+          "icon": "user"
+        }
+      },
+      "summary": "Compassionate and versatile Licensed Practical Nurse with a strong background in client care, customer service, and team leadership. Eager to leverage a diverse skill set from both customer service and healthcare training to provide excellent patient care in a clinical or long-term care setting.",
+      "tags": [],
+      "updated_date": "2026-11-30T22:27:31.204Z",
+      "work_history": [
+        {
+          "title": "LPN",
+          "company_name": "Sincere Senior Living",
+          "summary": "Dementia unit, medication, Charting, management, staffing, scheduling",
+          "is_current": true,
+          "duration": {
+            "months": 16,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 7,
+            "year": 2025
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2026
+          },
+          "date_start": "2025-07-01",
+          "date_end": "2026-11-01"
+        },
+        {
+          "title": "Stylist AND Spa Lead",
+          "company_name": "Redhead Salon",
+          "summary": "* Managed daily operations, inventory, and staff training * Provided personalized services including cuts, color, facials, waxing, and customer consultations",
+          "is_current": true,
+          "duration": {
+            "months": 123,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 8,
+            "year": 2016
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2026
+          },
+          "location": {
+            "city": "Davie",
+            "state": "FL",
+            "country_code": "US"
+          },
+          "date_start": "2016-08-01",
+          "date_end": "2026-11-01"
+        },
+        {
+          "title": "Stylist AND Esthetician",
+          "company_name": "Moments Salon and Day Spa",
+          "summary": "* Delivered full-service treatments in a busy salon/spa setting * Built lasting relationships with clientele through high-quality care and service",
+          "is_current": false,
+          "duration": {
+            "months": 140,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 10,
+            "year": 2004
+          },
+          "end_date": {
+            "month": 6,
+            "year": 2016
+          },
+          "location": {
+            "city": "Mt. Laurel",
+            "state": "NJ",
+            "country_code": "US"
+          },
+          "date_start": "2004-10-01",
+          "date_end": "2016-06-01"
+        }
+      ],
+      "entered_stage": "2026-11-30T22:27:25.132Z",
+      "bias_status": "applicant",
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "_id": "0b3427add6b1",
+      "meta_id": "324e7593791a",
+      "address": "Texas, US",
+      "cover_letter": "Denise Davis-Ortiz\n915-820-7082\naacew.10425@gmail.com\nSan Angelo, Texas\nNovember 27, 2026\nDear Hiring Manager,\n\nI am writing to express my interest in a position within your organization. I bring a strong commitment to leadership, operational excellence, team development, and achieving organizational objectives. I am confident that my professional skills, leadership abilities, and results-driven approach would make me a valuable addition to your management team.\nThroughout my professional career, I have developed strong leadership, communication, organizational, and problem-solving skills. I understand the importance of building productive teams, establishing clear expectations, maintaining accountability, and creating an environment where employees are motivated to perform at their highest level.\nMy management approach focuses on leading by example, identifying opportunities for improvement, streamlining operations, managing resources effectively, and ensuring that business goals and performance expectations are consistently met. I am comfortable making important decisions, resolving challenges, handling competing priorities, and working collaboratively with employees, leadership, and other departments to achieve successful outcomes.\nI take pride in being a dependable, adaptable, and solutions-oriented professional who understands that successful management requires both strong leadership and the ability to recognize and develop the potential of others. I am always looking for opportunities to improve processes, strengthen team performance, enhance customer satisfaction, and contribute to the overall success of an organization.\nI would welcome the opportunity to bring my leadership capabilities, professional work ethic, and commitment to excellence to your organization. Thank you for your time and consideration. I look forward to the opportunity to discuss how my qualifications and management approach can contribute to your company's continued growth and success.\nSincerely,\nDenise Davis-Ortiz",
+      "creation_date": "2026-11-29T00:54:02.549Z",
+      "education": [
+        {
+          "school_name": "Angelo State University",
+          "field_of_study": "Psychology",
+          "degree": "M.S.",
+          "end_date": {
+            "year": 2022,
+            "month": 12
+          },
+          "date_end": "2022-12-15",
+          "date_start": "2019-09-01",
+          "start_date": {
+            "year": 2019,
+            "month": 9
+          }
+        },
+        {
+          "school_name": "Park University",
+          "field_of_study": "Psychology",
+          "degree": "B.S",
+          "end_date": {
+            "year": 2017,
+            "month": 6
+          },
+          "date_end": "2017-06-08",
+          "date_start": "2014-01-15",
+          "start_date": {
+            "year": 2014,
+            "month": 1
+          }
+        }
+      ],
+      "email_address": "aacew.10425@gmail.com",
+      "followed_by": [],
+      "headline": "Director Of Reimbursement @ MHMR",
+      "initial": "D",
+      "name": "Denise Davis-Ortiz",
+      "origin": "applied",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "9158207082",
+      "questionnaire": [
+        {
+          "body": "",
+          "text": "What type of position are you hoping to find, and what interests you about that work?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "76cfa759d5b3",
+          "response": "Remote Positions- For example:Virtual Admissions or any other position you may think I may be a good fit for. I'd like to help make a difference."
+        },
+        {
+          "text": "What makes you interested in joining Adolescent Wellness Academy?",
+          "required": false,
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "b7f10fcd8cc7",
+          "body": "",
+          "response": "I did my research on the organization and I like what the company stands for."
+        },
+        {
+          "text": "What experience do you have supporting adolescents, families, or individuals receiving behavioral health services?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "c3f9bb6c2081",
+          "body": "",
+          "response": "I have extensive experience in this area. Please see all of the specifics listed on my resume."
+        },
+        {
+          "text": "Is there anything specific you would like our People & Culture team to consider when reviewing your application?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "909357995c3d",
+          "body": "",
+          "response": "I'd like an opportunity to show the organization that I would be a great asset to the team and would be dependable and committed to the organization."
+        }
+      ],
+      "resume": {
+        "file_name": "Resume-D.Ortiz-11.22.2026.pdf?key=3ce107f5-da17-463c-b832-bbee8bc0247e",
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/0b3427add6b1/resume",
+        "error": false,
+        "_id": "c7abb404a8c29a5fb8aa2993613745ba"
+      },
+      "source": {
+        "id": "portal",
+        "name": "Career Portal"
+      },
+      "stage": {
+        "id": "applied",
+        "name": "Applied",
+        "type": {
+          "id": "applied",
+          "name": "Applied",
+          "icon": "user"
+        }
+      },
+      "summary": "Case Management \nMH Discharges\nMH Clinic Experience \nMental Health First Aid\nInstructor—Certified\nMilitary Culturally\nCompetent–Certified\nCertified Safety Planning\nIntervention Trainer of\nTrainers",
+      "tags": [],
+      "updated_date": "2026-11-29T00:54:08.962Z",
+      "work_history": [
+        {
+          "title": "Director Of Reimbursement",
+          "company_name": "MHMR",
+          "summary": "Responsible for managing the company's client service team, billing team, EHR team and system in addition to provider credentialing. Responsibilities include setting goals and objectives, overseeing budgets and schedules, developing strategies to optimize operations, and assisting staff in complicated situations. Other duties include resolving ER issues, providing employee guidance, issue correction action when necessary and employee evaluations. * Analyze reporting data & execute strategic adjustments to drive profitability. * Implement operational changes to achieve margin targets. * Responsible for interviewing & hiring all staff, disciplinary actions, retention, and termination of staff. * Address both client & employee concerns by resolving them promptly and efficiently while adhering to company policies and procedures. * Manage and update provider credentialing portfolios. * Oversee SmartCare EHR system. * Ensure financials are current for billing purposes. * Oversee denials, recoupments & appeals * Prepare client monthly statements. * Create and implement SOPS for CBO & client account staff. * Enforce collection TAC Rules and regulations to ensure compliance. * Over CBO staff & Medicaid, SNAP, TANF and SSA/SSDI applications and denials. * RSIG Board Member",
+          "is_current": true,
+          "duration": {
+            "months": 58,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2022
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2026
+          },
+          "location": {
+            "city": "San Angelo",
+            "state": "TX",
+            "country_code": "US"
+          },
+          "date_start": "2022-01-01",
+          "date_end": "2026-11-01"
+        },
+        {
+          "title": "Discharge Planner",
+          "company_name": "River Crest Hospital",
+          "summary": "Provide discharge planning and case management services, crisis intervention and liaison services with referral sources and other departments within the 80-bed facility to all patients alike including but not limited to: children, adolescents, young adults, adults, and seniors. * Attend treatment teams with physicians and clinicians to discuss patient progress, patient diagnosis, patient care, medication, and discharge planning. * Schedule and coordinate transportation for all patients. * Align placements, and schedule after care appointments accordingly (inpatient /outpatient) * Assist patients in finding suitable physicians, therapists, and aftercare. * Work closely with CPS, APS, and law enforcement. * Maintain professional relationships with referral sources and patient liaisons. * Comply with applicable privacy and confidentiality laws and regulations, to include, but not limited to, the Health Insurance Portability and Accountability Act and Privacy Standards (HIPAA) and the Texas Medical Privacy Act (Texas Health & Safety Code, Chapter 181)",
+          "is_current": false,
+          "duration": {
+            "months": 23,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2021
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2022
+          },
+          "location": {
+            "city": "San Angelo",
+            "state": "TX",
+            "country_code": "US"
+          },
+          "date_start": "2021-01-01",
+          "date_end": "2022-12-01"
+        },
+        {
+          "title": "Office Manager/Intake Specialist",
+          "company_name": "",
+          "summary": "Responsible for overall management of the CSR staff including but not limited to: Interviewing & hiring all CSR staff, disciplinary actions, retention, and termination of CSR staff, and CSR scheduling. Serve as initial point of contact for clients & therapists. * Serve as initial contact for clients attending therapy appointments at WTCG and by phone for intake-greeting clients, answering/directing phone calls made to the center, scheduling/cancelling client appointments, taking new client information, entering client information into the Electronic Medical Record, processing payments from clients, maintaining the receipt books, ensuring that office equipment is properly stocked and maintained, and maintaining the cleanliness and functionality of lobby/waiting/common areas. * Assist in managing multiple therapist schedules with regard to client scheduling, rescheduling, and cancellations. * Process new client documentation in a timely manner. * Collaborate with the billing department to ensure necessary information is available to facilitate prompt collection of payment. * Create policies and procedures for staff to follow. * Conduct monthly CSR meetings. * Liaise between CSRs, billing, and administrative staff to address on-the-spot concerns. * Direct phone calls to WTCG personnel as appropriate. * Receive payment for services from clients and provide necessary receipts. * Compassionately interact with clients of all socio-economic & educational levels. * Serve as point of contact for providers needing help with referrals. * Manage all referrals and wait lists/reports. * Create, revise, and maintain intake forms/policy forms. * Grant Writing/Revisions/Reporting/ Revise other center grants as necessary for grammar/flow/content/consistency. * Copy, edit marketing materials, donor support letters, etc.",
+          "is_current": false,
+          "duration": {
+            "months": 35,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2018
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2020
+          },
+          "location": {
+            "city": "West",
+            "state": "Texas",
+            "country_code": "US"
+          },
+          "date_start": "2018-01-01",
+          "date_end": "2020-12-01"
+        },
+        {
+          "title": "Project Manager",
+          "company_name": "GC Services",
+          "summary": "Manage Operations for GC Services' Clients: MBFS, FCBI 1st Party, ezCater. Strategically track and manage performance. Establish performance goals to improve profitability and customer service. Analyze statistical data using a comprehensive reporting structure. Directly manage each account daily in addition to vendor manager relations. * Organize and manage Productive Utilization, VTO, MVTO and RVTO to ensure profitability. * Launched all three new accounts for the company. * Coach and develop Unit Managers and CSRs daily to ensure that client guidelines are being implemented and performance goals are met. * Enforce Standard Operating Procedures specifically for each client. * Attend QBR's and devise QBR presentations for each program. * Attend calibration and monitoring sessions to ensure program compliance and CSAT. * Compile weekly forecasts and projections for each project. * Manage Key Performance Indicators (KPI's): FCR, CFI, AHT (TT/Wrap/Hold), Effort to Resolve, Productive Utilization. * Manage attrition on each project. * Effectively managed 15 Team Managers, 2 Operations Mangers, and 80-160 FTE. * Compile complex EOM reports for VP /EVP and Vendor Managers. * Compile monthly invoices for each client per MSA's/Contracts. * Handle ER investigations and manage ER issues effectively.",
+          "is_current": false,
+          "duration": {
+            "months": 119,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2007
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2016
+          },
+          "location": {
+            "city": "El Paso",
+            "state": "TX",
+            "country_code": "US"
+          },
+          "employees_supervised": 15,
+          "date_start": "2007-01-01",
+          "date_end": "2016-12-01"
+        }
+      ],
+      "entered_stage": "2026-11-29T00:54:02.551Z",
+      "bias_status": "applicant",
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "_id": "e6a5ef3b6977",
+      "meta_id": "1312a7d4ea0b",
+      "address": "New Hampshire, US",
+      "cover_letter": "Dear whom it may concern,\n\nI am writing to ask for your consideration for employment. I am extremely passionate about the process of mental health. I am also in recovery from ED, Domestic violence, substance abuse and other mental health related behaviors, which is what led me to want to be a part of this field. I believe that my personal experience has allowed me to empathize and has created a drive to do everything possible for those who have endured similar experiences and to help them obtain a safe and healthy lifestyle. I am passionate about mental health and recovery due to the fact that I believe it is overlooked and not always dealt with appropriately and would like to be a part of changing that. Every single individual has a voice and I believe that they deserve to be heard.  I believe that I would be a good fit for this position due to the positivity I bring to my work place. I think bringing positivity and making connections with people in the workplace helps create a more enjoyable environment to be a part of, which in turn builds work ethic. I also believe that I am able to use my past and current experiences, strengths and hope, to relate and positively influence these individuals on working towards a safe and healthy lifestyle while implementing healthy boundaries. I would be a good fit for this position because I am empathetic, understanding, honest, dedicated, I am a fast learner, reliable worker and I possess good communication skills. I thrive off of helping whoever I possibly can. I am more than happy to complete any certifications/ training programs necessary for employment.\n\nThank you for your anticipated consideration.\n\nWarm regards,\nBriana Liner",
+      "creation_date": "2026-11-21T20:40:38.015Z",
+      "education": [
+        {
+          "school_name": "Plymouth State University",
+          "field_of_study": "Studied Criminal Justice",
+          "degree": "Unknown Degree",
+          "start_date": {
+            "year": 2017
+          },
+          "end_date": {
+            "year": 2018
+          }
+        },
+        {
+          "school_name": "LaSalle Academy",
+          "field_of_study": "",
+          "degree": "Unknown Degree",
+          "end_date": {
+            "year": 2017
+          }
+        }
+      ],
+      "email_address": "briliner17@gmail.com",
+      "followed_by": [],
+      "headline": "Behavioral health technician @ Canterbury Behavioral Health Granite Recovery centers",
+      "initial": "B",
+      "name": "Briana Liner",
+      "origin": "applied",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "4015955527",
+      "questionnaire": [
+        {
+          "body": "",
+          "text": "What type of position are you hoping to find, and what interests you about that work?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "76cfa759d5b3",
+          "response": "I am looking for a remote/work from home job. I am interested in working in the field of mental health because it is something that I have a very strong passion for."
+        },
+        {
+          "text": "What makes you interested in joining Adolescent Wellness Academy?",
+          "required": false,
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "b7f10fcd8cc7",
+          "body": "",
+          "response": "I am interested in Joining Adolescent Wellness academy because I have struggled with mental health in the past and throughout my personal journey, I have a passion of helping those who are willing to get help. I believe mental health is severely over looked and would love to do anything I can to help individuals who are struggling, get help."
+        },
+        {
+          "text": "What experience do you have supporting adolescents, families, or individuals receiving behavioral health services?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "c3f9bb6c2081",
+          "body": "",
+          "response": "I have previously worked in an PHP/IOP substance abuse treatment center as a case manager. My current position is a Behavioral health technician at a residential/PHP/IOP behavioral health center."
+        },
+        {
+          "text": "Is there anything specific you would like our People & Culture team to consider when reviewing your application?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "909357995c3d",
+          "body": "",
+          "response": "I am open to obtaining any courses and/or certifications necessary."
+        }
+      ],
+      "resume": {
+        "file_name": "Official-Resume-2.docx.pdf?key=ac8e7279-b4c8-407f-afca-94564b3424d5",
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/e6a5ef3b6977/resume",
+        "error": false,
+        "_id": "8384fa04ca064ef7b89953f583f0d43b"
+      },
+      "source": {
+        "id": "portal",
+        "name": "Career Portal"
+      },
+      "stage": {
+        "id": "applied",
+        "name": "Applied",
+        "type": {
+          "id": "applied",
+          "name": "Applied",
+          "icon": "user"
+        }
+      },
+      "tags": [],
+      "updated_date": "2026-11-21T20:40:38.743Z",
+      "work_history": [
+        {
+          "title": "Behavioral health technician",
+          "company_name": "Canterbury Behavioral Health Granite Recovery centers",
+          "summary": "- Mental health support - Toxicology screening - Narcan training - De-escalation training - Intakes",
+          "is_current": true,
+          "duration": {
+            "months": 20,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 3,
+            "year": 2025
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2026
+          },
+          "location": {
+            "city": "Canterbury",
+            "state": "NH",
+            "country_code": "US"
+          },
+          "date_start": "2025-03-01",
+          "date_end": "2026-11-01"
+        },
+        {
+          "title": "Peer recovery coach",
+          "company_name": "Ocean State Recovery Center",
+          "summary": "- Group Facilitating - Toxicology screening - Narcan training - RBT through Relias Academy",
+          "is_current": false,
+          "duration": {
+            "months": 16,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2024
+          },
+          "end_date": {
+            "month": 5,
+            "year": 2025
+          },
+          "location": {
+            "city": "Johnston",
+            "state": "Rhode Island",
+            "country_code": "US"
+          },
+          "date_start": "2024-01-01",
+          "date_end": "2025-05-01"
+        },
+        {
+          "title": "Front desk receptionist",
+          "company_name": "Body Piercer Hold Steady Tattoo",
+          "summary": "West Warwick Rhode Island August 2022- August 2023 -Sterilizing equipment -Setting up tray with sterile and appropriate supplies -Body piercing -Changing jewelry - Ensuring and maintaining shop cleanliness -Autoclave equipment -Re-opening piercings -Restocking supplies -Front desk receptionist -Selling jewelry",
+          "is_current": false,
+          "duration": {
+            "months": 12,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 8,
+            "year": 2022
+          },
+          "end_date": {
+            "month": 8,
+            "year": 2023
+          },
+          "location": {
+            "city": "West Warwick",
+            "state": "Rhode Island",
+            "country_code": "US"
+          },
+          "date_start": "2022-08-01",
+          "date_end": "2023-08-01"
+        },
+        {
+          "title": "Veterinary Technician Assistant",
+          "company_name": "VCA Weymouth MA",
+          "summary": "- Keeping a clean work environment - Keeping all carts stocked at all times - Restraining animals - Changing the bedding - Bringing the animals out for bathroom breaks - Nail Clipping - Sanitary Baths",
+          "is_current": false,
+          "duration": {
+            "months": 3,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2022
+          },
+          "end_date": {
+            "month": 4,
+            "year": 2022
+          },
+          "location": {
+            "city": "Weymouth",
+            "state": "MA",
+            "country_code": "US"
+          },
+          "date_start": "2022-01-01",
+          "date_end": "2022-04-01"
+        },
+        {
+          "title": "Desk Staff Personal trainer",
+          "company_name": "Northeast Health and Fitness",
+          "summary": "- Greet people by the desk - Sign individuals up for membership - Book consults - Clean equipment - Keep gym Clean - Restock and refill paper towels and sanitize spray bottles",
+          "is_current": false,
+          "duration": {
+            "months": 6,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 9,
+            "year": 2021
+          },
+          "end_date": {
+            "month": 3,
+            "year": 2022
+          },
+          "location": {
+            "city": "Abington",
+            "state": "MA",
+            "country_code": "US"
+          },
+          "date_start": "2021-09-01",
+          "date_end": "2022-03-01"
+        },
+        {
+          "title": "Personal trainer",
+          "company_name": "Groomer Pro Grooming",
+          "summary": "- Bathe dogs with appropriate product - Blow dry dogs coat - Brush out and de-shed dogs - Cut/trim dogs coat - Brush dogs' teeth - Clean dogs' ears - Disinfect grooming room, crates, grooming equipment - Maintain a safe and enjoyable environment",
+          "is_current": false,
+          "duration": {
+            "months": 1,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 6,
+            "year": 2021
+          },
+          "end_date": {
+            "month": 7,
+            "year": 2021
+          },
+          "location": {
+            "city": "Coventry",
+            "state": "Rhode Island",
+            "country_code": "US"
+          },
+          "date_start": "2021-06-01",
+          "date_end": "2021-07-01"
+        },
+        {
+          "title": "Title Unknown",
+          "company_name": "Bather Off The Leash Doggy Daycare",
+          "summary": "- Bathe dogs with the appropriate product - Blow dry dogs coat - Brush out and Deshed dogs - Trim paw pads - Cleanse ears - Brush teeth - Trim nails - Disinfect Grooming room, crates, grooming table",
+          "is_current": false,
+          "duration": {
+            "months": 14,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 9,
+            "year": 2019
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2020
+          },
+          "location": {
+            "city": "Attleboro",
+            "state": "Massachusetts",
+            "country_code": "US"
+          },
+          "date_start": "2019-09-01",
+          "date_end": "2020-11-01"
+        },
+        {
+          "title": "Server Mulligans Tap",
+          "company_name": "room and Eatery",
+          "summary": "Restocked silverware, cups, salad dressings, and other preparatory work as needed Washed dishes and assisted with preparing the meat portions for the kitchen staff Took orders from customers and ensured that they received prompt and high quality service",
+          "is_current": false,
+          "duration": {
+            "months": 3,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 6,
+            "year": 2018
+          },
+          "end_date": {
+            "month": 9,
+            "year": 2018
+          },
+          "location": {
+            "city": "Waterville Valley",
+            "state": "NH",
+            "country_code": "US"
+          },
+          "date_start": "2018-06-01",
+          "date_end": "2018-09-01"
+        },
+        {
+          "title": "Pool Attendant Dock Staff",
+          "company_name": "Brewers Marina",
+          "summary": "Assisted with hosting marina-wide events, such as weekly barbeques and Kids' Day Assisted with boat dockage Attended to marina pools to ensure that sanitation standards were met Maintenance of marina grounds",
+          "is_current": false,
+          "duration": {
+            "months": 2,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 6,
+            "year": 2017
+          },
+          "end_date": {
+            "month": 8,
+            "year": 2017
+          },
+          "location": {
+            "city": "Warwick",
+            "state": "RI",
+            "country_code": "US"
+          },
+          "date_start": "2017-06-01",
+          "date_end": "2017-08-01"
+        },
+        {
+          "title": "Cashier",
+          "company_name": "DePetrillos Pizza",
+          "summary": "Operated the cash register and handled financial transactions Assisted with customer orders Maintenance of sanitation standards, of establishment Continuously ensured that there was a sufficient amount of pizza and calzones that were prepared",
+          "is_current": false,
+          "duration": {
+            "months": 1,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 7,
+            "year": 2016
+          },
+          "end_date": {
+            "month": 8,
+            "year": 2016
+          },
+          "location": {
+            "city": "Coventry",
+            "state": "RI",
+            "country_code": "US"
+          },
+          "date_start": "2016-07-01",
+          "date_end": "2016-08-01"
+        },
+        {
+          "title": "Student Involvement",
+          "company_name": "La Salle Academy",
+          "summary": "",
+          "is_current": false,
+          "duration": {
+            "months": 11,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2016
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2016
+          },
+          "location": {
+            "city": "Providence",
+            "state": "RI",
+            "country_code": "US"
+          },
+          "date_start": "2016-01-01",
+          "date_end": "2016-12-01"
+        },
+        {
+          "title": "Member LaSallian Youth",
+          "company_name": "La Salle Academy",
+          "summary": "",
+          "is_current": false,
+          "duration": {
+            "months": 11,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2016
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2016
+          },
+          "location": {
+            "city": "Providence",
+            "state": "RI",
+            "country_code": "US"
+          },
+          "date_start": "2016-01-01",
+          "date_end": "2016-12-01"
+        },
+        {
+          "title": "Great Dane Rescue Volunteer",
+          "company_name": "",
+          "summary": "Assisted with fundraisers Hosted events assisted in rehoming dogs",
+          "is_current": false,
+          "duration": {
+            "months": 24,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 6,
+            "year": 2015
+          },
+          "end_date": {
+            "month": 6,
+            "year": 2017
+          },
+          "date_start": "2015-06-01",
+          "date_end": "2017-06-01"
+        },
+        {
+          "title": "Member Softball Team",
+          "company_name": "La Salle Academy",
+          "summary": "",
+          "is_current": false,
+          "duration": {
+            "months": 35,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2015
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2017
+          },
+          "location": {
+            "city": "Providence",
+            "state": "RI",
+            "country_code": "US"
+          },
+          "date_start": "2015-01-01",
+          "date_end": "2017-12-01"
+        },
+        {
+          "title": "Member Basketball Team",
+          "company_name": "La Salle Academy",
+          "summary": "",
+          "is_current": false,
+          "duration": {
+            "months": 11,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 2015
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2015
+          },
+          "location": {
+            "city": "Providence",
+            "state": "RI",
+            "country_code": "US"
+          },
+          "date_start": "2015-01-01",
+          "date_end": "2015-12-01"
+        }
+      ],
+      "entered_stage": "2026-11-21T20:40:38.017Z",
+      "bias_status": "applicant",
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "_id": "2a7ebc37f921",
+      "meta_id": "511fd37f23eb",
+      "address": "North Carolina, US",
+      "creation_date": "2026-10-01T12:41:31.734Z",
+      "education": [
+        {
+          "school_name": "East Carolina University",
+          "field_of_study": "",
+          "degree": "Bachelors"
+        }
+      ],
+      "email_address": "alecm9690@yahoo.com",
+      "followed_by": [],
+      "headline": "Talent Acquisition Specialist ABA Recruiter @ Discovery ABA",
+      "initial": "A",
+      "name": "Alec Murphy",
+      "origin": "applied",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "+1 585 503 2089",
+      "questionnaire": [
+        {
+          "text": "How did you hear about this opportunity?",
+          "type": {
+            "id": "multiplechoice",
+            "name": "Multiple Choice"
+          },
+          "required": true,
+          "options": [
+            {
+              "text": "Current Employee Referral",
+              "enabledActions": []
+            },
+            {
+              "text": "Job Board",
+              "enabledActions": []
+            },
+            {
+              "text": "Social Media",
+              "enabledActions": []
+            },
+            {
+              "text": "Career Fair or Community Event",
+              "enabledActions": []
+            },
+            {
+              "text": "Direct Outreach from Our Recruitment Team",
+              "enabledActions": []
+            },
+            {
+              "text": "AWA/PRC Website",
+              "enabledActions": []
+            },
+            {
+              "text": "Other",
+              "enabledActions": []
+            }
+          ],
+          "_id": "1788265090244",
+          "body": "",
+          "response": "Job Board"
+        },
+        {
+          "text": "What compensation range would you be open to considering?",
+          "type": {
+            "id": "text",
+            "name": "Text"
+          },
+          "required": true,
+          "_id": "ca6dd7cfcf6a",
+          "body": "<p>Please provide a specific amount or a range.</p>",
+          "response": "Open"
+        },
+        {
+          "text": "How would you describe your level of Spanish fluency?",
+          "options": [
+            {
+              "text": "Fluent or bilingual",
+              "enabledActions": []
+            },
+            {
+              "text": "Conversational ",
+              "enabledActions": []
+            },
+            {
+              "text": "Basic",
+              "enabledActions": []
+            },
+            {
+              "text": "No Spanish fluency"
+            }
+          ],
+          "type": {
+            "id": "multiplechoice",
+            "name": "Multiple Choice"
+          },
+          "required": true,
+          "_id": "5006856ff101",
+          "body": "",
+          "response": "No Spanish fluency"
+        },
+        {
+          "text": "Everyone completes a Level 2 background screening and a drug test before starting. Are you comfortable completing both?",
+          "options": [
+            {
+              "text": "Yes",
+              "enabledActions": []
+            },
+            {
+              "text": "No",
+              "enabledActions": []
+            }
+          ],
+          "type": {
+            "id": "multiplechoice",
+            "name": "Multiple Choice"
+          },
+          "required": true,
+          "_id": "58bdb2f795f7",
+          "body": "",
+          "response": "Yes"
+        },
+        {
+          "text": "Do you have any misdemeanor or felony convictions or pending criminal charges that may affect your Level 2 background screening?",
+          "type": {
+            "id": "multiplechoice",
+            "name": "Multiple Choice"
+          },
+          "required": true,
+          "options": [
+            {
+              "text": "Yes",
+              "enabledActions": []
+            },
+            {
+              "text": "No",
+              "enabledActions": []
+            },
+            {
+              "text": "Unsure",
+              "enabledActions": []
+            }
+          ],
+          "_id": "1790784006367",
+          "body": "",
+          "response": "No"
+        },
+        {
+          "text": "If yes or unsure, have you applied for or received an AHCA or DCF exemption? Please share its status and any relevant details.",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": false,
+          "_id": "1790784006368",
+          "body": ""
+        },
+        {
+          "text": "We prefer to record and transcribe interviews so we can focus on you, not our notes. Is that okay with you?",
+          "body": "<p><span style=\"\">You can change your mind anytime.</span></p>",
+          "type": {
+            "id": "multiplechoice",
+            "name": "Multiple Choice"
+          },
+          "required": true,
+          "options": [
+            {
+              "text": "Yes, I consent to recording and transcribing. "
+            },
+            {
+              "text": "No, I do not consent to recording and transcribing. "
+            }
+          ],
+          "_id": "1790170915445",
+          "response": "Yes, I consent to recording and transcribing. "
+        },
+        {
+          "text": "In your most recent role, what was your starting compensation and your current or ending compensation?",
+          "body": "<p><br></p>",
+          "type": {
+            "id": "text",
+            "name": "Text"
+          },
+          "required": true,
+          "_id": "1789475303321",
+          "response": "N/a"
+        },
+        {
+          "text": "Why did you leave, or why are you considering leaving, this role?",
+          "type": {
+            "id": "text",
+            "name": "Text"
+          },
+          "required": true,
+          "_id": "1789475303322",
+          "body": "",
+          "response": "New opportunities. Work life balance."
+        },
+        {
+          "text": "Who was (or is) your direct supervisor in this role?",
+          "body": "<p><span style=\"\">Please provide their name, title, professional email address, and phone number.</span></p>",
+          "type": {
+            "id": "text",
+            "name": "Text"
+          },
+          "required": true,
+          "_id": "1789475303323",
+          "response": "Director of talent"
+        },
+        {
+          "text": "If we asked this supervisor about your performance, what would they say was your most significant area for growth, and why?",
+          "type": {
+            "id": "text",
+            "name": "Text"
+          },
+          "required": true,
+          "_id": "1789475303324",
+          "body": "",
+          "response": "Leadership and training others."
+        },
+        {
+          "text": "Please attach any relevant licenses, certifications, awards, or other credentials you would like us to consider.",
+          "body": "<p><span style=\"\">Include license type, issuing state or board, and expiration date, if applicable.</span></p>",
+          "type": {
+            "id": "file",
+            "name": "File Attachment"
+          },
+          "required": false,
+          "_id": "1790170915446"
+        }
+      ],
+      "resume": {
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/2a7ebc37f921/resume",
+        "file_name": "1790851188027-AlecMurphyResume26.pdf?key=94580f96-ecc3-4063-a053-98f9a4591197",
+        "_id": "79b577fa2e2cdecfda8acbef1cb90687"
+      },
+      "source": {
+        "id": "indeed-organic-jobs",
+        "name": "Indeed Organic Jobs"
+      },
+      "stage": {
+        "id": 1790168918301,
+        "name": "Experimental",
+        "type": {
+          "id": "feedback",
+          "name": "Feedback",
+          "icon": "users"
+        }
+      },
+      "summary": "Recruiting for 10+ years. 6 years in healthcare and 4 in finance/it.\nVery coachable and has been apart of numerous leadership teams. Have led most companies if KPIs and set numerous company records for hiring and retention.",
+      "tags": [],
+      "updated_date": "2026-11-19T20:11:38.948Z",
+      "work_history": [
+        {
+          "title": "Talent Acquisition Specialist ABA Recruiter",
+          "company_name": "Discovery ABA",
+          "summary": "Led full-cycle recruitment for clinical and administrative roles within the Applied Behavior Analysis (ABA) field, with a focus on hiring Registered Behavior Technicians (RBTs) and Board Certified Behavior Analysts (BCBAs) across North Carolina. Successfully sourced, screened, and placed high-quality candidates using a combination of job boards, networking, referrals, and targeted outreach strategies. Built and developed a team of RBT-focused recruiters, providing ongoing mentorship, training, and performance coaching to improve hiring outcomes and team efficiency. Established and refined recruitment processes, including interview workflows, candidate pipelines, and onboarding coordination to support rapid organizational growth. Partnered closely with clinical leadership to understand staffing needs, forecast hiring demands, and align recruitment strategies with business goals. Maintained strong candidate relationships, ensuring a positive experience from initial contact through offer acceptance and onboarding. Tracked and analyzed recruitment metrics (time-to-fill, conversion rates, candidate quality) to continuously optimize hiring strategies. Played a key role in scaling the organization's workforce by consistently meeting and exceeding hiring targets in a competitive healthcare market.",
+          "is_current": true,
+          "duration": {
+            "months": 14,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 6,
+            "year": 2025
+          },
+          "end_date": {
+            "month": 8,
+            "year": 2026
+          },
+          "location": {
+            "city": "Wilmington",
+            "state": "NC",
+            "country_code": "US"
+          }
+        },
+        {
+          "title": "Senior Talent Acquisition Specialist",
+          "company_name": "EasterSealsUCP",
+          "summary": "Provide 360, Full life-cycle recruiting for numerous territories. Specialized in recruiting Registered Behavior Technicians, ABA Therapists, and BCBA professionals. Consistently hired DSP/ Paraprofessionals, Qualified Professionals, Associate Professionals, Program Supervisors, Developmental Disability Nurses, LPN's and other roles within the Mental Health and IDD realm. Personally direct 3 weekly territorial meetings with over 15 Case Supervisors/ Case Managers Recruit for 4 diverse areas, sourcing, interviewing, aiding in the onboarding process Extend offers to prospective candidates based on experience. Set up family interviews, training and certifications classes with applicant Meet with family to find out personal needs, and culture fit. In sole charge of running the recruiting efforts for ICS program. Trained incoming TAS/Recruiters to company standards. Community Based Care, Wilmington, NC",
+          "is_current": false,
+          "duration": {
+            "months": 31,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 11,
+            "year": 2022
+          },
+          "end_date": {
+            "month": 6,
+            "year": 2025
+          },
+          "location": {
+            "city": "Wilmington",
+            "state": "NC",
+            "country_code": "US"
+          },
+          "employees_supervised": 3
+        },
+        {
+          "title": "Senior Recruiter HR Assistant",
+          "company_name": "SME",
+          "summary": "Provide 360, Full life-cycle recruiting for numerous territories. Personally direct 2 daily territorial meetings with over 8 Case Supervisors/ Case Managers Recruit for two diverse areas, sourcing, interviewing, aiding in the onboarding process Extend offers to prospective candidates based on experience. Set up family interviews, training and certifications classes with applicant Meet with family to find out personal needs, and culture fit. Assisted in day to day operations and a Day Program for individuals with Special Needs Consistently hired DSP/ Paraprofessionals, Qualified Professionals, Associate Professionals, & Program Supervisors. Train new recruiter in GoogleDocs, ATS, Full Cycle Recruiting.",
+          "is_current": false,
+          "duration": {
+            "months": 8,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 3,
+            "year": 2022
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2022
+          },
+          "employees_supervised": 2
+        },
+        {
+          "title": "General Manager Operations Manager",
+          "company_name": "Olives A Greek Kitchen",
+          "summary": "* Manage day to day scheduling for all employees * Oversee payroll and all expenses for business * In charge of ordering all food/paper/plastic and items daily and weekly * Train, check-in, and provide progress reports for all employees using ServeSafe (NC) restaurant standards * Provide day to day instructions with staff and management to ensure streamlined success from FOH and BOH operations * Schedule appropriate cleaning services for regular upkeep such as pest control, garbage pickup, SYSCO orders, etc. * Adhere to health inspectors guidelines for restaurant cleanliness protocols",
+          "is_current": false,
+          "duration": {
+            "months": 11,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 4,
+            "year": 2020
+          },
+          "end_date": {
+            "month": 3,
+            "year": 2021
+          },
+          "location": {
+            "city": "Manteo",
+            "state": "NC",
+            "country_code": "US"
+          }
+        },
+        {
+          "title": "Sourcing Recruiter",
+          "company_name": "Randstad USA Staffing Firm",
+          "summary": "* Find and provide leads for clients based on the job at hand * Qualify candidates, speak about credentials and determine if you should continue or terminate candidate * Schedule, coordinate interviews * Prepare candidates for each interview * Provide analysis for 15 states in the Midwest region and provide results to upper Management *Worked mainly with skilled labor contractors via Assemblers Inc. *Familiar with piece-pay work",
+          "is_current": false,
+          "duration": {
+            "months": 12,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 4,
+            "year": 2019
+          },
+          "end_date": {
+            "month": 4,
+            "year": 2020
+          },
+          "location": {
+            "city": "Charlotte",
+            "state": "NC",
+            "country_code": "US"
+          }
+        },
+        {
+          "title": "Senior Recruiter",
+          "company_name": "Marchon Partners",
+          "summary": "*Provided 360, full life-cycle of recruitment nationally * Coverage of all levels of recruitment in the Financial Services and IT realm * Successfully relocating candidates throughout the nation for employment * Worked on numerous roles at once * Oversaw numerous accounts where I managed every aspect from onboarding to maintaining relationships and retention * Proven success in training and mentoring new hires",
+          "is_current": false,
+          "duration": {
+            "months": 11,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 5,
+            "year": 2018
+          },
+          "end_date": {
+            "month": 4,
+            "year": 2019
+          },
+          "location": {
+            "city": "Charlotte",
+            "state": "NC",
+            "country_code": "US"
+          }
+        },
+        {
+          "title": "Executive Recruiter",
+          "company_name": "Linium Resources",
+          "summary": "* Coverage of all levels of recruitment in the Financial Services realm * Successfully relocating candidates throughout the nation for employment * Extremely efficient in meeting difficult deadlines while multitasking * Ability to adapt and recruit for multiple roles at once Cold calling at least 75+/day * Proven success in training and mentoring new hires * Extensive track record of successful relationship and placement of clients and candidates",
+          "is_current": false,
+          "duration": {
+            "months": 11,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 6,
+            "year": 2017
+          },
+          "end_date": {
+            "month": 5,
+            "year": 2018
+          },
+          "location": {
+            "city": "Charlotte",
+            "state": "NC",
+            "country_code": "US"
+          }
+        },
+        {
+          "title": "Recruiter",
+          "company_name": "International Market Recruiters",
+          "summary": "* Provided 360, full life-cycle of recruitment nationally for direct/permanent placement positions within the financial industries * Specialized in primarily direct placement recruiting for financial professionals throughout the United States * Gained high level understanding of the financial industry * Grasp knowledge of marketplace cuts, valuable time in the recruiting process for human resources * Coverage in Back Office, Middle Office, Front * Ability to prioritize and execute within deadlines",
+          "is_current": false,
+          "duration": {
+            "months": 28,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 2,
+            "year": 2015
+          },
+          "end_date": {
+            "month": 6,
+            "year": 2017
+          },
+          "location": {
+            "city": "Charlotte",
+            "state": "NC",
+            "country_code": "US"
+          }
+        }
+      ],
+      "entered_stage": "2026-10-14T17:00:47.481Z",
+      "bias_status": "applicant",
+      "ai_score": {
+        "status": "completed",
+        "score": 7.3,
+        "recommendation": "Strong match",
+        "completed_at": "2026-10-01T12:41:57.233Z"
+      },
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "_id": "8816ea5de2ed",
+      "meta_id": "70e67ad6b7df",
+      "creation_date": "2026-10-13T14:12:25.250Z",
+      "education": [],
+      "email_address": "bellkristy87@yahoo.com",
+      "followed_by": [],
+      "headline": "Admissions Intake Manager Admissions Coordinator Intake Specialist @ ADVANCED RECOVERY SYSTEMS",
+      "initial": "K",
+      "name": "Kristy Seeley",
+      "origin": "sourced",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "+1 321-502-3404",
+      "sourced_by": {
+        "_id": "c33b51bf818d",
+        "email_address": "devanne.bourcier@awellnessacademy.com",
+        "name": "Devanne Bourcier",
+        "username": "devannebourcier",
+        "initial": "D"
+      },
+      "resume": {
+        "_id": "26adff66837c77b833653e93bf104e4a",
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/8816ea5de2ed/resume",
+        "file_name": "Kristy%20Seeley%20Resume%20_2023.pdf?key=427b1169-0da9-43bc-a47e-1236a16f8055"
+      },
+      "stage": {
+        "id": 1790168918301,
+        "name": "Experimental",
+        "type": {
+          "id": "feedback",
+          "name": "Feedback",
+          "icon": "users"
+        }
+      },
+      "summary": "Experienced behavioral health and recovery services professional with more than 7 years of direct experience in substance abuse and mental health treatment and 17+ years of customer-facing experience. Certified Peer Support Specialist with extensive knowledge of addiction recovery, behavioral healthcare, client intake, admissions, insurance verification, treatment coordination, referrals, and aftercare planning. Known for building rapport with clients and families, communicating effectively during sensitive situations, and working collaboratively with clinical and administrative teams. Strong combination of professional behavioral-health experience, recovery-focused knowledge, customer service, and administrative expertise. ================ Compassionate Communication Able to communicate with individuals and families experiencing difficult circumstances while maintaining professionalism and appropriate boundaries. Behavioral Health Knowledge Strong practical understanding of addiction, recovery, mental health treatment, treatment levels of care, admissions, and continuity of care. Administrative Excellence Experienced managing documentation, insurance verification, referrals, calls, admissions, and multiple time-sensitive responsibilities. Team Leadership & Collaboration Experienced working alongside clinical and administrative professionals and training/supporting staff in admissions operations. Client Advocacy Passionate about helping people navigate treatment systems, understand available resources, and connect with appropriate support.",
+      "tags": [
+        "prc",
+        "referral"
+      ],
+      "updated_date": "2026-11-19T20:11:09.868Z",
+      "work_history": [
+        {
+          "title": "Admissions Intake Manager Admissions Coordinator Intake Specialist",
+          "company_name": "ADVANCED RECOVERY SYSTEMS",
+          "summary": "Progressive seven-year career within a behavioral healthcare organization specializing in substance abuse and mental health treatment Managed and coordinated admissions for individuals seeking substance abuse and behavioral health treatment. Conducted and coordinated client intake and assessment processes. Verified insurance benefits and assisted clients and families with treatment-access information. Communicated with prospective clients, families, healthcare professionals, insurance representatives, and treatment providers. Assisted with appropriate treatment placement and coordination of referrals. Supported individuals and families navigating highly emotional and often time-sensitive circumstances. Coordinated aftercare, discharge planning, and continuity-of-care needs. Maintained accurate and confidential client documentation. Collaborated closely with clinical, medical, admissions, and administrative teams. Trained and supported staff regarding admissions and intake procedures. Managed high call volumes, multiple client needs, documentation requirements, and time-sensitive responsibilities. Developed strong working knowledge of addiction treatment, behavioral health services, levels of care, and recovery resources. Built trust and rapport with clients while maintaining professional boundaries and confidentiality. MYXX MASTERS -- Florida Part-Time / Gig Worker Current Provide dependable customer service and support in flexible, fast-paced environments. Adapt quickly to different assignments, customer needs, and workplace expectations. Maintain professionalism, reliability, and strong interpersonal communication. Currently seeking a consistent, permanent position where extensive behavioral health, administrative, and customer-service experience can be utilized.",
+          "is_current": false,
+          "duration": {
+            "months": 86,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 9,
+            "year": 2017
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2024
+          },
+          "location": {
+            "city": "Winter Park",
+            "state": "FL",
+            "country_code": "US"
+          }
+        }
+      ],
+      "custom_attributes": [],
+      "entered_stage": "2026-11-04T16:55:51.273Z",
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "_id": "6a820cadaf8b",
+      "meta_id": "5234f39c6d7f",
+      "address": "Florida, US",
+      "cover_letter": "Dear AWA People & Culture Team,\n\nI’m writing to join AWA’s Talent Network because your work sits exactly where my experience and my heart meet: helping young people and their families through some of the hardest moments of their lives.\n\nFor more than 25 years, I have designed and facilitated learning programs, coached leaders and individuals, and coordinated group programs in person and online, in English and in Spanish. Early in my career in Venezuela, I co-facilitated a community prevention program for adolescents sponsored by Empresas Polar, with workshops on substance use and teen pregnancy prevention for teens living near the company’s facilities. That experience showed me how much prevention depends on reaching families in their own language and reality.\n\nThis work is also personal. Addiction to alcohol and drugs has touched my own family, and I have lost a young family member to its consequences. I now have four young grandchildren, and the idea of contributing to prevention efforts that protect children like them means a great deal to me.\n\nI believe I could add value to AWA by supporting staff training and onboarding, developing educational workshops for families, especially Spanish-speaking families, or helping coordinate programs so that teens and parents stay engaged and informed. I’m based in Miami, fully bilingual, and comfortable working remotely or on-site in Miami.\n\nThank you for considering my application. I would welcome the chance to learn how I could support your team and the families you serve.\n\nWarm regards,\nEsther Leon\n(713) 504-7640 · leoncesther@gmail.com · linkedin.com/in/esther-leon-ld",
+      "creation_date": "2026-11-18T03:20:08.842Z",
+      "education": [
+        {
+          "school_name": "University of Central",
+          "field_of_study": "Computer Science",
+          "degree": "B.S."
+        },
+        {
+          "school_name": "Universidad José Antonio Páez",
+          "field_of_study": "Education, Teacher Training",
+          "degree": "Diploma in Education"
+        }
+      ],
+      "email_address": "estherleonc@gmail.com",
+      "followed_by": [],
+      "headline": "Administrative Assistant @ The Painters Store U S A Inc",
+      "initial": "E",
+      "name": "Esther Leon de Delgado",
+      "origin": "applied",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "7135047640",
+      "questionnaire": [
+        {
+          "body": "",
+          "text": "What type of position are you hoping to find, and what interests you about that work?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "76cfa759d5b3",
+          "questionnaire_id": "0d6422866121",
+          "response": "I’m looking for a role in staff training, family education, or program coordination, ideally remote or based in Miami. What interests me most is helping people learn skills they can use right away, and doing it in a way that feels human and respectful. I have spent 25+ years designing workshops and group programs, and I’m especially motivated when the work serves Spanish-speaking families."
+        },
+        {
+          "text": "What makes you interested in joining Adolescent Wellness Academy?",
+          "required": false,
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "b7f10fcd8cc7",
+          "questionnaire_id": "0d6422866121",
+          "body": "",
+          "response": "WA’s mission of supporting teens and their families through accessible, virtual care is the kind of purposeful work I want to do. Many Hispanic families struggle to find mental health support in their own language and cultural context. I would like to contribute by helping your team and the families you serve communicate, learn, and stay engaged, in English and in Spanish."
+        },
+        {
+          "text": "What experience do you have supporting adolescents, families, or individuals receiving behavioral health services?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "c3f9bb6c2081",
+          "questionnaire_id": "0d6422866121",
+          "body": "",
+          "response": "In Venezuela, I worked as an independent consultant co-facilitating a community prevention program for adolescents sponsored by Empresas Polar, one of the country’s largest companies. The program served teens from the communities around Polar’s facilities, where most of its employees and their families live, and included workshops on substance use prevention and teen pregnancy prevention, delivered in several rounds. I have not worked in a clinical behavioral health setting. My related experience also includes a 4-year diploma program in Gestalt theory and practice, focused on facilitating personal processes; years of coaching individuals through career transitions, self-confidence and emotional challenges; facilitating online group programs for Spanish-speaking women; and over a year supporting Medicare and Medicaid members, including dual-eligible members, in a HIPAA-regulated healthcare environment. I bring strong listening skills, discretion, and a calm presence with people in difficult moments."
+        },
+        {
+          "text": "Is there anything specific you would like our People & Culture team to consider when reviewing your application?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "909357995c3d",
+          "questionnaire_id": "0d6422866121",
+          "body": "",
+          "response": "I’m fully bilingual and based in Miami. I’m most interested in remote or Miami-based roles where I can use my training and facilitation experience, for example staff onboarding and training, or educational workshops for families in Spanish. I’m happy to share samples of my program materials: \n\nhttps://drive.google.com/drive/folders/1paOEKO8n-z8YuenrLtrqrmsUy7oeWr05?usp=sharing"
+        }
+      ],
+      "resume": {
+        "file_name": "Esther-Leon-AWA.pdf?key=19914e66-6170-4e02-bee7-d3536e45d5d9",
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/6a820cadaf8b/resume",
+        "error": false,
+        "_id": "894b38a1b6c43dad2a6101bce5369126"
+      },
+      "social_profiles": [
+        {
+          "type": "linkedin",
+          "typeName": "LinkedIn",
+          "typeId": "linkedin",
+          "url": "https://linkedin.com/in/esther-leon-ld"
+        }
+      ],
+      "source": {
+        "id": "linkedin",
+        "name": "LinkedIn",
+        "type": "free"
+      },
+      "stage": {
+        "id": "applied",
+        "name": "Applied",
+        "type": {
+          "id": "applied",
+          "name": "Applied",
+          "icon": "user"
+        }
+      },
+      "summary": "Bilingual learning and development professional with 25+ years designing and facilitating workshops, coaching individuals and leaders, and coordinating in-person and virtual group programs. Experience includes co-facilitating a community prevention program for adolescents on substance use and teen pregnancy, and supporting Medicare and Medicaid members in a HIPAA-regulated healthcare setting. Known for a calm, empathetic presence, clear communication with families in their own language, and well-organized program logistics.",
+      "tags": [],
+      "updated_date": "2026-11-18T03:20:09.958Z",
+      "work_history": [
+        {
+          "title": "Administrative Assistant",
+          "company_name": "The Painters Store U S A Inc",
+          "summary": "Hired full-time after a temporary assignment covering a leave of absence. Reconciled bank accounts for four affiliated companies, processed biweekly payroll and commissions in QuickBooks, and managed accounts payable and daily cash close.",
+          "is_current": false,
+          "duration": {
+            "months": 4,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 2,
+            "year": 2026
+          },
+          "end_date": {
+            "month": 6,
+            "year": 2026
+          },
+          "location": {
+            "city": "Miami",
+            "state": "FL",
+            "country_code": "US"
+          },
+          "date_start": "2026-02-01",
+          "date_end": "2026-06-01"
+        },
+        {
+          "title": "Bilingual Spanish Member Experience Associate",
+          "company_name": "Alignment Healthcare USA",
+          "summary": "Guided Spanish- and English-speaking Medicare Advantage members on benefits, coverage and eligibility, including Medicare, Medicaid and dual-eligible plans. Analyzed billing and claims issues, including denials, and coordinated with providers to resolve them. Protected member confidentiality and documented every interaction in a highly regulated, HIPAA-compliant environment.",
+          "is_current": false,
+          "duration": {
+            "months": 15,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 9,
+            "year": 2024
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2025
+          },
+          "date_start": "2024-09-01",
+          "date_end": "2025-12-01"
+        },
+        {
+          "title": "Independent Coach AND Learning Facilitator",
+          "company_name": "",
+          "summary": "Designed and facilitated 9 live online group programs for 75 participants, mostly Spanish-speaking professional women in the U.S., Canada, Latin America and Europe. Coached 70+ individual clients through career transitions, self-confidence, emotional challenges and communication. Managed all program logistics: registration, scheduling, attendance, participant communication and follow-up. Built proprietary curriculum integrating adult learning, emotional intelligence and coaching, delivered fully online via Zoom.",
+          "is_current": true,
+          "duration": {
+            "months": 98,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 9,
+            "year": 2018
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2026
+          },
+          "date_start": "2018-09-01",
+          "date_end": "2026-11-01"
+        },
+        {
+          "title": "Administrator HR AND IT Manager",
+          "company_name": "Del Corp C A",
+          "summary": "Coordinated recruitment, onboarding, training and performance evaluations supervised 10+ administrative and IT staff. Managed billing, accounts receivable and payable, purchasing, budgeting, payroll and inventory.",
+          "is_current": false,
+          "duration": {
+            "months": 159,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 11,
+            "year": 2003
+          },
+          "end_date": {
+            "month": 2,
+            "year": 2017
+          },
+          "location": {
+            "city": "Valencia",
+            "country_code": "VE"
+          },
+          "employees_supervised": 10,
+          "date_start": "2003-11-01",
+          "date_end": "2017-02-01"
+        },
+        {
+          "title": "Co Founder AND Principal Consultant",
+          "company_name": "Kenaz C A",
+          "summary": "Co-founded a leadership development and organizational consulting firm serving 15+ client organizations in manufacturing and services. Designed and facilitated 30+ leadership programs for 900+ professionals and coached 250+ executives and leaders. Started every engagement with a needs assessment through interviews with managers and HR used role-plays with real cases, job aids and follow-up to transfer learning to the job.",
+          "is_current": false,
+          "duration": {
+            "months": 156,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 11,
+            "year": 2003
+          },
+          "end_date": {
+            "month": 11,
+            "year": 2016
+          },
+          "location": {
+            "city": "Valencia",
+            "country_code": "VE"
+          },
+          "date_start": "2003-11-01",
+          "date_end": "2016-11-01"
+        },
+        {
+          "title": "Senior Quality Assurance Consultant",
+          "company_name": "Intesa - PDVSA SAIC joint venture",
+          "summary": "Managed an enterprise-wide customer satisfaction study with Gartner Group covering 30,000+ users. Facilitated about 30 training workshops a year applied CMM and ITIL quality frameworks.",
+          "is_current": false,
+          "duration": {
+            "months": 71,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 1997
+          },
+          "end_date": {
+            "month": 12,
+            "year": 2002
+          },
+          "location": {
+            "city": "Caracas",
+            "country_code": "VE"
+          },
+          "date_start": "1997-01-01",
+          "date_end": "2002-12-01"
+        },
+        {
+          "title": "Senior Systems Programmer",
+          "company_name": "Maraven",
+          "summary": "Community & Prevention Experience Co-facilitator (independent consultant), adolescent prevention program sponsored by Empresas Polar, Venezuela: workshops on substance use prevention and teen pregnancy prevention for teens from communities near the company's facilities, delivered in several rounds.",
+          "is_current": false,
+          "duration": {
+            "months": 119,
+            "calculated": true
+          },
+          "start_date": {
+            "month": 1,
+            "year": 1987
+          },
+          "end_date": {
+            "month": 12,
+            "year": 1996
+          },
+          "date_start": "1987-01-01",
+          "date_end": "1996-12-01"
+        }
+      ],
+      "entered_stage": "2026-11-18T03:20:08.845Z",
+      "bias_status": "applicant",
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "_id": "02036aafa688",
+      "meta_id": "bf24d6722333",
+      "cover_letter": "Jennifer Winston Lake Worth Beach, FL (561) 445-8308 \nwinstoneclectic@gmail.com\n\nNovember 9, 2026\nHiring Team Adolescent Wellness Academy\nRe: Creative Group Facilitator, Adolescent Mental Health\n\nDear Hiring Team,\nI recently came across your Creative Group Facilitator opening and wanted to introduce myself. I understand the position may have been filled, but I would welcome consideration for this or future opportunities with Adolescent Wellness Academy.\n\nMy background brings together adolescent behavioral health support, recovery group facilitation, visual arts education, and fitness and wellness programming. \n\nAt Family Center for Recovery, I supported adolescents and adults in structured treatment settings. At Futures Recovery Healthcare, I facilitated recovery support groups and helped alumni connect with resources and coping strategies. More recently, as an art teacher, I have designed creative activities that encourage confidence, expression, and engagement.\n\nI am especially drawn to opportunities to help young people strengthen self-esteem and positive self-talk through art, movement, drama-inspired expression, and mindfulness. My approach values practical DBT-informed skills and creative activities as complements to the work of licensed treatment professionals.\n\nI would be grateful for the opportunity to discuss how my experience might support your programming. I have attached my resume for your consideration. \n\nThank you for your time.\n\nWarm regards, Jennifer Winston",
+      "creation_date": "2026-11-09T12:09:41.395Z",
+      "education": [
+        {
+          "school_name": "Northeastern University",
+          "field_of_study": "Comunications/ Organizational concentration",
+          "degree": "B.S.",
+          "start_date": {
+            "year": 1994,
+            "month": 9
+          },
+          "end_date": {
+            "year": 1999,
+            "month": 6
+          },
+          "is_current": false,
+          "summary": "Northeasterns  co-op program  gave me the opportunity to gain experience in child development / mental health issues alternating classes and job training each semester.   My last position was at the Harvard eating disorder center before graduating with a Bachelor of Science in Communications with a concentration in Organizational Communications.",
+          "date_start": "1994-09-09",
+          "date_end": "1999-06-09"
+        }
+      ],
+      "email_address": "winstoneclectic@gmail.com",
+      "followed_by": [],
+      "headline": "Art Teacher /Mindfulness/creative development @ Woodmont Camp & Afterschool",
+      "initial": "J",
+      "name": "Jennifer Winston",
+      "origin": "applied",
+      "overall_score": {
+        "very_good": [],
+        "good": [],
+        "neutral": [],
+        "poor": [],
+        "very_poor": [],
+        "scored_count": 0,
+        "average_score": null
+      },
+      "phone_number": "5614458308",
+      "profile_photo_url": "https://www.gravatar.com/avatar/75eddbb00a5129df3ce879124fc28ded",
+      "questionnaire": [
+        {
+          "body": "",
+          "text": "What type of position are you hoping to find, and what interests you about that work?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "76cfa759d5b3",
+          "questionnaire_id": "0d6422866121",
+          "response": "I’m seeking a facilitator position where I can combine my experience in behavioral healthcare, adolescent development, and creative programming. I’m particularly interested in helping young people develop confidence, emotional resilience, and healthy coping skills."
+        },
+        {
+          "text": "What makes you interested in joining Adolescent Wellness Academy?",
+          "required": false,
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "_id": "b7f10fcd8cc7",
+          "questionnaire_id": "0d6422866121",
+          "body": "",
+          "response": "I’m drawn to the opportunity to make a meaningful difference during a critical stage of adolescent development. My background in behavioral healthcare and education has reinforced my belief in the importance of compassionate support, creative engagement, and building trusting relationships."
+        },
+        {
+          "text": "What experience do you have supporting adolescents, families, or individuals receiving behavioral health services?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "c3f9bb6c2081",
+          "questionnaire_id": "0d6422866121",
+          "body": "",
+          "response": "At Futures Recovery Healthcare, I worked in behavioral health support and alumni services, helping individuals navigate recovery and maintain connections to ongoing support. My experience as an art educator has also involved working extensively with children and adolescents, facilitating structured activities and encouraging personal growth."
+        },
+        {
+          "text": "Is there anything specific you would like our People & Culture team to consider when reviewing your application?",
+          "type": {
+            "id": "paragraph",
+            "name": "Paragraph"
+          },
+          "required": true,
+          "_id": "909357995c3d",
+          "questionnaire_id": "0d6422866121",
+          "body": "",
+          "response": "My background uniquely combines behavioral healthcare, group facilitation, visual arts education, and wellness programming. I would welcome the opportunity to bring this multidisciplinary experience to your team and contribute to a supportive, engaging environment for adolescents."
+        }
+      ],
+      "resume": {
+        "file_name": "Jennifer_Winston_Adolescent_Wellness_Resume_Updated.pdf?key=c75bd65a-5634-41b3-92d3-b5745857b488",
+        "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/02036aafa688/resume",
+        "error": false,
+        "_id": "3196a3a54737eb7b402fabacd292c7ad"
+      },
+      "social_profiles": [
+        {
+          "type": "indeed",
+          "url": "https://indeed.com/r/JENNIFER-WINSTON/476e5904e6087c17"
+        }
+      ],
+      "source": {
+        "id": "portal",
+        "name": "Career Portal"
+      },
+      "stage": {
+        "id": "applied",
+        "name": "Applied",
+        "type": {
+          "id": "applied",
+          "name": "Applied",
+          "icon": "user"
+        }
+      },
+      "summary": "Multidisciplinary facilitator combining adolescent behavioral health support,\nrecovery group leadership, visual arts education, and fitness/wellness\nprogramming. Experienced in structured treatment settings and in developing\nengaging activities that foster self-expression, confidence, connection, and\npractical coping skills. Interested in creative, movement-based, and DBT-informed\nprogramming delivered in collaboration with clinical teams.",
+      "tags": [],
+      "updated_date": "2026-11-09T12:09:46.250Z",
+      "work_history": [
+        {
+          "company_name": "Woodmont Camp & Afterschool",
+          "title": "Art Teacher /Mindfulness/creative development",
+          "summary": "Design and lead age-appropriate visual arts activities for Pre-K through middle school students, including painting, collage, sculpture, and mixed media. Adapt activities to varied learning and behavioral needs while encouraging confidence, communication, and self-expression.",
+          "is_current": true,
+          "start_date": {
+            "year": 2025,
+            "month": 6
+          },
+          "date_start": "2025-06-09"
+        },
+        {
+          "company_name": "Futures Recovery Healthcare",
+          "title": "Alumni Support Specialist/Interdepartmental Behavioral Health Technician",
+          "summary": "Supported a caseload of up to 75 alumni through outreach, aftercare resources, and ongoing recovery engagement. Facilitated virtual recovery support groups and SMART Recovery meetings; reinforced DBT-informed coping skills. Documented services using KIPU and SharePoint and coordinated recovery-focused events.",
+          "is_current": false,
+          "start_date": {
+            "year": 2022,
+            "month": 1
+          },
+          "end_date": {
+            "year": 2023,
+            "month": 3
+          },
+          "date_start": "2022-01-09",
+          "date_end": "2023-03-31"
+        },
+        {
+          "company_name": "Family Center for Recovery",
+          "title": "Behavioral Health Technician",
+          "summary": "Supported adolescents and adults in residential and partial-hospitalization programs. Monitored activities, documented observations, and reinforced positive communication and DBT/CBT-informed coping skills in coordination with treatment staff.",
+          "is_current": false,
+          "start_date": {
+            "year": 2021,
+            "month": 3
+          },
+          "end_date": {
+            "year": 2022,
+            "month": 1
+          },
+          "date_start": "2021-03-09",
+          "date_end": "2022-01-09"
+        },
+        {
+          "company_name": "Fitnatics, LLC",
+          "title": "Founder & Fitness Specialist",
+          "summary": "Founded and operated a personal training and wellness business; developed individualized exercise and wellness programs and managed client relationships.",
+          "is_current": false,
+          "start_date": {
+            "year": 2003,
+            "month": 1
+          },
+          "end_date": {
+            "year": 2019,
+            "month": 12
+          },
+          "date_start": "2003-01-09",
+          "date_end": "2019-12-09"
+        },
+        {
+          "company_name": "Ongoing",
+          "title": "Independent Mixed-Media Artist",
+          "summary": "Create painting, collage, mixed-media, and transformed art objects, drawing on art as a means of storytelling and personal expression.",
+          "is_current": true,
+          "start_date": {
+            "year": 2000,
+            "month": 9
+          },
+          "date_start": "2000-09-09"
+        }
+      ],
+      "entered_stage": "2026-11-09T12:09:41.397Z",
+      "bias_status": "applicant",
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    },
+    {
+      "error": "API Rate limit exceeded",
+      "status": 429,
+      "_eligible_for_outreach": true,
+      "_exclusion_reason": null
+    }
+  ]
+}
