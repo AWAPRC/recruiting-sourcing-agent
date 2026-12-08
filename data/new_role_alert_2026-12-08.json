@@ -1,37 +1,238 @@
 {
   "new_roles": [
     {
-      "_id": "399ba592ed13",
+      "_id": "4300107bf4fc",
       "type": {
-        "id": "fullTime",
-        "name": "Full-Time"
+        "id": "contract",
+        "name": "Contract"
       },
       "state": "published",
-      "name": "Talent Acquisition Specialist",
-      "friendly_id": "399ba592ed13-talent-acquisition-specialist",
+      "name": "Music Therapist (Master's Level): Group Facilitator",
+      "friendly_id": "4300107bf4fc-music-therapist-master-s-level-group-facilitator",
       "experience": null,
       "location": {
-        "id": "12ecce30d23d",
+        "id": "2cb28a586bc9",
         "country": {
-          "name": "United States",
-          "id": "US"
+          "id": "US",
+          "name": "United States"
         },
         "state": {
           "id": "FL",
           "name": "Florida"
         },
+        "city": "Coconut Creek",
         "primary": true,
-        "is_remote": true,
-        "remote_details": {
-          "value": "remote",
-          "label": "Fully remote, no location restrictions"
+        "is_remote": false,
+        "streetAddress": {
+          "location": "4611 Johnson Rd, Coconut Creek, FL 33073, USA",
+          "components": [
+            {
+              "long_name": "4611",
+              "short_name": "4611",
+              "types": [
+                "street_number"
+              ]
+            },
+            {
+              "long_name": "Johnson Road",
+              "short_name": "Johnson Rd",
+              "types": [
+                "route"
+              ]
+            },
+            {
+              "long_name": "Coconut Creek",
+              "short_name": "Coconut Creek",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Broward County",
+              "short_name": "Broward County",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Florida",
+              "short_name": "FL",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "United States",
+              "short_name": "US",
+              "types": [
+                "country",
+                "political"
+              ]
+            },
+            {
+              "long_name": "33073",
+              "short_name": "33073",
+              "types": [
+                "postal_code"
+              ]
+            },
+            {
+              "long_name": "4361",
+              "short_name": "4361",
+              "types": [
+                "postal_code_suffix"
+              ]
+            }
+          ],
+          "lat": 26.3125953,
+          "lng": -80.18727009999999
         },
-        "name": "United States"
+        "name": "Coconut Creek, FL"
       },
       "education": null,
-      "department": "Corporate / Administrative",
-      "requisition_id": "CORP-TAA-12072026",
-      "description": "<h1>Talent Acquisition Specialist (Remote)</h1>\n<p><strong>Fully Remote | Full-Time | Monday to Friday, 9:00 AM to 5:00 PM ET | $55,000/year</strong></p>\n<h3>About the Role</h3>\n<p>Love talking with people and helping them land somewhere great? As our Talent Acquisition Specialist, you recruit, interview, and onboard the people who care for teens, adults, and families at Adolescent Wellness Academy (AWA) and Principles Recovery Center (PRC). You own each hire from application through their first 100 days. This is an entry-level role with full training, built for an empathetic listener with sharp intuition and a head for data, ready to grow a career in recruiting and HR.</p>\n<p><strong>Backgrounds that translate well:</strong> Recruiting · Talent Acquisition · HR Coordinator · HR Assistant · Onboarding · Admissions · Customer Success · Sales Development · Staffing</p>\n<h3>What You'll Do</h3>\n<ul>\n<li>Full-cycle recruiting: sourcing, screening, interviewing, and references</li>\n<li>20 hours a week of live phone and video interviews</li>\n<li>Onboarding: offer paperwork, day-one readiness, and system access</li>\n<li>New hire check-ins through Day 100</li>\n<li>Hiring manager updates, hiring huddles, and weekly recaps</li>\n<li>Same-day notes in Breezy HR; onboarding in Paylocity</li>\n<li>AI tools and recruiting data to work smarter</li>\n</ul>\n<h3>Your First 6 Months</h3>\n<ul>\n<li>30 days: learn our systems, roles, and hiring guides</li>\n<li>60 days: lead Personal Impact Interviews on your own</li>\n<li>90 days: run full-cycle recruiting for up to 5 roles</li>\n<li>120 days: launch onboarding packets and system access</li>\n<li>6 months: carry 10 active roles, application through Day 100</li>\n</ul>\n<h3>What We're Looking For</h3>\n<p><strong>Required</strong></p>\n<ul>\n<li>1+ year of recruiting or HR experience</li>\n<li>Thrives on high-volume calls and follow-ups</li>\n<li>Empathetic, active listener who makes people feel heard</li>\n<li>Strong intuition: notices what feels off and asks the next question</li>\n<li>Data-driven: tracks the numbers and uses them to decide</li>\n<li>Organized, accountable, and coachable</li>\n<li>Warm, clear communicator by phone, video, and email</li>\n<li>Comfortable with AI and new technology</li>\n<li>Available Monday to Friday, 9:00 AM to 5:00 PM ET</li>\n<li>Private workspace with reliable internet in an approved state</li>\n<li>Eligible for a Level 2 background check and drug screen</li>\n</ul>\n<p><strong>Preferred</strong></p>\n<ul>\n<li>Healthcare experience (behavioral health not required)</li>\n<li>Onboarding or new hire coordination</li>\n<li>ATS or HRIS experience: Breezy HR, Paylocity, or similar</li>\n<li>Bilingual English and Spanish</li>\n</ul>\n<h3>What We Offer</h3>\n<ul>\n<li>$55,000/year</li>\n<li>Medical, dental, and vision insurance</li>\n<li>PTO and paid holidays</li>\n<li>401(k)</li>\n<li>Fully remote work</li>\n<li>Paid training and growth through Dare to Grow</li>\n</ul>\n<p>AWA and PRC are behavioral health organizations operating PHP and IOP programs for adolescents and adults across South Florida and virtually. We Choose Kindness, Deliver Results, Dare to Grow, Spread Optimism, and Contribute to the Whole. If you want your work to change lives, we want to meet you.</p>\n<p><strong>Learn More:</strong> <a href=\"https://adolescentwellnessacademy.com/\">Adolescent Wellness Academy</a></p>",
+      "department": "Adolescent Wellness Academy - Boca",
+      "requisition_id": "AWA-BOC-GF-12082026",
+      "description": "<p><strong>1099 Contract | On Site | Boca Raton, FL</strong><br><strong>Starting at $80 per group (1.5 hours)</strong></p>\n<p><strong>About the Role</strong><br>Music reaches teens when words can't. You lead music therapy groups for teens in AWA's adolescent PHP and IOP program and partner with our clinical team so each session supports treatment goals.</p>\n<p><strong>What You'll Do</strong></p>\n<ul><li>Lead structured 1.5-hour music therapy groups for adolescents</li><li>Build emotional expression, coping skills, and connection through music</li><li>Align groups with the clinical team's treatment focus</li><li>Document each session on time and share progress or concerns with the team</li></ul>\n<p><strong>Required</strong></p>\n<ul><li>Master's degree in Music Therapy or a related clinical field with music therapy training</li><li>Copies of your degree and all certifications before start</li><li>Experience facilitating music therapy groups with adolescents or young adults</li><li>Eligible for Level 2 background and drug screen</li></ul>\n<p><strong>Preferred</strong></p>\n<ul><li>MT-BC (Board Certified Music Therapist)</li><li>Other certifications (NMT, Florida LMHC, LCSW, LMFT, or registered intern)</li><li>PHP/IOP or behavioral health experience</li><li>Bilingual English and Spanish</li></ul>\n<p>AWA provides PHP and IOP mental health services for adolescents and families across South Florida. If music is how you help people heal, we want to meet you.</p>\n<p><strong>Learn More:</strong> <a href=\"https://adolescentwellnessacademy.com/\">Adolescent Wellness Academy</a></p>",
+      "category": null,
+      "application_form": {
+        "name": "required",
+        "headline": "optional",
+        "summary": "optional",
+        "profile_photo": "optional",
+        "address": "hidden",
+        "salary": "hidden",
+        "email_address": "required",
+        "phone_number": "required",
+        "resume": "required",
+        "work_history": "optional",
+        "education": "optional",
+        "cover_letter": "optional",
+        "preferred_location": "hidden",
+        "questionnaire_in_experience": true
+      },
+      "creator_id": "c33b51bf818d",
+      "creation_date": "2026-12-08T21:12:39.447Z",
+      "updated_date": "2026-12-08T21:23:22.393Z",
+      "questionnaire_id": "f362c75cc342",
+      "all_users": [
+        "c33b51bf818d",
+        "e837860c49c0",
+        "99b44f51e79a",
+        "427fccb71603",
+        "8dae58b42e71"
+      ],
+      "all_admins": [
+        "c33b51bf818d",
+        "e837860c49c0",
+        "99b44f51e79a",
+        "427fccb71603",
+        "8dae58b42e71"
+      ],
+      "pipeline_id": "1717ab121122",
+      "candidate_type": "all",
+      "tags": [
+        "awa boca",
+        "shanta"
+      ],
+      "org_type": "position",
+      "ai_scoring_enabled": false,
+      "salary": {
+        "from": null,
+        "to": null,
+        "period": "Yearly",
+        "currency": "USD"
+      }
+    },
+    {
+      "_id": "e0b32f26e231",
+      "type": {
+        "id": "contract",
+        "name": "Contract"
+      },
+      "state": "published",
+      "name": "Music Therapist (Master's Level): Group Facilitator",
+      "friendly_id": "e0b32f26e231-music-therapist-master-s-level-group-facilitator",
+      "experience": null,
+      "location": {
+        "id": "60e74224c1c6",
+        "country": {
+          "id": "US",
+          "name": "United States"
+        },
+        "state": {
+          "id": "FL",
+          "name": "Florida"
+        },
+        "city": "Miami",
+        "primary": true,
+        "is_remote": false,
+        "streetAddress": {
+          "location": "9350 Sunset Dr, Miami, FL 33173, USA",
+          "components": [
+            {
+              "long_name": "9350",
+              "short_name": "9350",
+              "types": [
+                "street_number"
+              ]
+            },
+            {
+              "long_name": "Sunset Drive",
+              "short_name": "Sunset Dr",
+              "types": [
+                "route"
+              ]
+            },
+            {
+              "long_name": "Miami",
+              "short_name": "Miami",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Miami-Dade County",
+              "short_name": "Miami-Dade County",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Florida",
+              "short_name": "FL",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "United States",
+              "short_name": "US",
+              "types": [
+                "country",
+                "political"
+              ]
+            },
+            {
+              "long_name": "33173",
+              "short_name": "33173",
+              "types": [
+                "postal_code"
+              ]
+            }
+          ]
+        },
+        "name": "Miami, FL"
+      },
+      "education": null,
+      "department": "Adolescent Wellness Academy - Kendall",
+      "requisition_id": "AWA-KDL-GF-12072026",
+      "description": "<p><strong>1099 Contract | On Site | Kendall, FL</strong><br><strong>Starting at $80 per group (1.5 hours)</strong></p>\n<p><strong>About the Role</strong><br>Music reaches teens when words can't. You lead music therapy groups for teens in AWA's adolescent PHP and IOP program and partner with our clinical team so each session supports treatment goals.</p>\n<p><strong>What You'll Do</strong></p>\n<ul><li>Lead structured 1.5-hour music therapy groups for adolescents</li><li>Build emotional expression, coping skills, and connection through music</li><li>Align groups with the clinical team's treatment focus</li><li>Document each session on time and share progress or concerns with the team</li></ul>\n<p><strong>Required</strong></p>\n<ul><li>Master's degree in Music Therapy or a related clinical field with music therapy training</li><li>Copies of your degree and all certifications before start</li><li>Experience facilitating music therapy groups with adolescents or young adults</li><li>Eligible for Level 2 background and drug screen</li></ul>\n<p><strong>Preferred</strong></p>\n<ul><li>MT-BC (Board Certified Music Therapist)</li><li>Other certifications (NMT, Florida LMHC, LCSW, LMFT, or registered intern)</li><li>PHP/IOP or behavioral health experience</li><li>Bilingual English and Spanish</li></ul>\n<p>AWA provides PHP and IOP mental health services for adolescents and families across South Florida. If music is how you help people heal, we want to meet you.</p>\n<p><strong>Learn More:</strong> <a href=\"https://adolescentwellnessacademy.com/\">Adolescent Wellness Academy</a></p>",
       "category": null,
       "application_form": {
         "name": "required",
@@ -39,39 +240,45 @@
         "summary": "optional",
         "profile_photo": "optional",
         "address": "required",
-        "salary": "required",
+        "salary": "hidden",
         "email_address": "required",
         "phone_number": "required",
         "resume": "required",
         "work_history": "optional",
         "education": "optional",
-        "cover_letter": "required",
+        "cover_letter": "optional",
         "preferred_location": "hidden",
         "questionnaire_in_experience": true
       },
       "creator_id": "c33b51bf818d",
-      "creation_date": "2026-12-07T18:01:32.524Z",
-      "updated_date": "2026-12-07T19:22:20.802Z",
+      "creation_date": "2026-12-08T21:12:45.404Z",
+      "updated_date": "2026-12-08T21:24:35.660Z",
       "questionnaire_id": "f362c75cc342",
       "all_users": [
         "c33b51bf818d",
-        "99b44f51e79a"
+        "e837860c49c0",
+        "99b44f51e79a",
+        "83ec318e2e10",
+        "319efa728748"
       ],
       "all_admins": [
         "c33b51bf818d",
-        "99b44f51e79a"
+        "e837860c49c0",
+        "99b44f51e79a",
+        "83ec318e2e10",
+        "319efa728748"
       ],
-      "pipeline_id": "bfab7e365ff9",
+      "pipeline_id": "1717ab121122",
       "candidate_type": "all",
       "tags": [
-        "devanne",
-        "corp"
+        "shanta",
+        "awa kendall"
       ],
       "org_type": "position",
       "ai_scoring_enabled": false,
       "salary": {
-        "from": 55000,
-        "to": 55000,
+        "from": null,
+        "to": null,
         "period": "Yearly",
         "currency": "USD"
       }
@@ -163,7 +370,7 @@
         }
       ],
       "resume": {
-        "file_name": "KB-Remote-HC-Resume.pdf?key=79ea6250-4468-4bb4-a11b-c8aaa64227cd",
+        "file_name": "KB-Remote-HC-Resume.pdf?key=85888fda-a579-4188-85a7-336197613036",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/395619501d04/resume",
         "error": false,
         "_id": "b54650dc378fecd25ed12ad6699a594d"
@@ -329,7 +536,7 @@
         }
       ],
       "resume": {
-        "file_name": "Kyra_Lemmon_Nursing_Resume-2.pdf?key=3364bdad-0b69-4e90-b55d-f0824d78ed29",
+        "file_name": "Kyra_Lemmon_Nursing_Resume-2.pdf?key=7681d7d9-d359-4e27-95df-38ae25cdaae6",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/e1a1252a894d/resume",
         "error": false,
         "_id": "7d576adf16c7254f7b26575ff450cf05"
@@ -527,7 +734,7 @@
         }
       ],
       "resume": {
-        "file_name": "Resume-D.Ortiz-11.22.2026.pdf?key=5afe395c-987a-444a-b61c-a56638bb976d",
+        "file_name": "Resume-D.Ortiz-11.22.2026.pdf?key=a52e46e9-3c56-4a94-8b25-ee8bef9c883c",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/0b3427add6b1/resume",
         "error": false,
         "_id": "c7abb404a8c29a5fb8aa2993613745ba"
@@ -745,7 +952,7 @@
         }
       ],
       "resume": {
-        "file_name": "Official-Resume-2.docx.pdf?key=f926a9d5-ea2c-406c-86f5-83ee1ed5a79c",
+        "file_name": "Official-Resume-2.docx.pdf?key=174baebe-e914-4feb-988a-e6366391b42a",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/e6a5ef3b6977/resume",
         "error": false,
         "_id": "8384fa04ca064ef7b89953f583f0d43b"
@@ -1383,7 +1590,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/2a7ebc37f921/resume",
-        "file_name": "1790851188027-AlecMurphyResume26.pdf?key=9e3b1a7f-f1e7-40f2-914b-668912649dc7",
+        "file_name": "1790851188027-AlecMurphyResume26.pdf?key=4c8ff830-1e84-4fef-bf13-7a33a04edc15",
         "_id": "79b577fa2e2cdecfda8acbef1cb90687"
       },
       "source": {
@@ -1627,7 +1834,7 @@
       "resume": {
         "_id": "26adff66837c77b833653e93bf104e4a",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/8816ea5de2ed/resume",
-        "file_name": "Kristy%20Seeley%20Resume%20_2023.pdf?key=01ed3d45-5d50-4d22-be65-3b9974df3e5a"
+        "file_name": "Kristy%20Seeley%20Resume%20_2023.pdf?key=819cff11-a184-4c58-a837-822a5183685c"
       },
       "stage": {
         "id": 1790168918301,
@@ -1758,7 +1965,7 @@
         }
       ],
       "resume": {
-        "file_name": "Esther-Leon-AWA.pdf?key=e1844f4b-01c6-4942-838a-d229c7e304b5",
+        "file_name": "Esther-Leon-AWA.pdf?key=7a9dc4a2-e812-4d54-99b5-0d7eda5c290b",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/6a820cadaf8b/resume",
         "error": false,
         "_id": "894b38a1b6c43dad2a6101bce5369126"
@@ -2044,7 +2251,7 @@
         }
       ],
       "resume": {
-        "file_name": "Jennifer_Winston_Adolescent_Wellness_Resume_Updated.pdf?key=d132a32b-e0f1-4b01-8693-df580d88360b",
+        "file_name": "Jennifer_Winston_Adolescent_Wellness_Resume_Updated.pdf?key=7fd61b33-a75c-4f0a-9013-2646b86483d3",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/02036aafa688/resume",
         "error": false,
         "_id": "3196a3a54737eb7b402fabacd292c7ad"
@@ -2235,7 +2442,7 @@
         }
       ],
       "resume": {
-        "file_name": "SABRINA-JONAS-RESUME-nov26.pdf?key=85f550d6-7301-442e-93e9-1c88435bf801",
+        "file_name": "SABRINA-JONAS-RESUME-nov26.pdf?key=2db60d4a-005f-4aab-ad4a-cc44337bdb5a",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/30a402ce64d3/resume",
         "error": false,
         "_id": "5c23d6d046c4e074d01628b641204d85"
@@ -2791,7 +2998,7 @@
         }
       ],
       "resume": {
-        "file_name": "Lafae-DuHaney-Resume-5-26-updated-PDF-.pdf?key=3f88c435-bd1a-4b76-8c21-4c39816d4774",
+        "file_name": "Lafae-DuHaney-Resume-5-26-updated-PDF-.pdf?key=4b0ce52d-7a28-42c8-8e40-64d38220dbc3",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/a365eae6cb2a/resume",
         "error": false,
         "_id": "55599f47f3c9e67b246589f2ff8786ef"
@@ -2985,7 +3192,7 @@
       "resume": {
         "_id": "3b6b1bbcdad6d07e6a480fe0cedf10c6",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/3071d1efed14/resume",
-        "file_name": "Fox Maxine R.pdf?key=e097a4cb-f853-4091-bb41-51939b113f05"
+        "file_name": "Fox Maxine R.pdf?key=b805bd29-f79d-43a5-9386-c28e66490bdb"
       },
       "stage": {
         "id": 1788361573586,
@@ -3168,7 +3375,7 @@
         }
       ],
       "resume": {
-        "file_name": "AshleyFernanResumeMSW.pdf?key=9f274382-f246-49ea-a6fa-b21ae065e1fe",
+        "file_name": "AshleyFernanResumeMSW.pdf?key=a9cbe055-e408-4ddd-8425-5d9a43d6f085",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/948aeadadc39/resume",
         "error": false,
         "_id": "03920a2904d0a832d6cbe172bf8e7249"
@@ -3350,7 +3557,7 @@
         }
       ],
       "resume": {
-        "file_name": "Chelsea-Resume26-2.pdf?key=380335e3-c0d8-4273-831d-a72c92a2edec",
+        "file_name": "Chelsea-Resume26-2.pdf?key=17e784fd-a68a-478c-8c42-a054b07cc9d5",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/4c36bf1d2769/resume",
         "error": false,
         "_id": "83186f4e86a0bccf3b81e1da06119da4"
@@ -3705,7 +3912,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/3bfcdcb20e93/resume",
-        "file_name": "1750550152213-GenevaWalker.pdf?key=4b470cf4-fb38-47f6-925d-10a3b7643bbc",
+        "file_name": "1750550152213-GenevaWalker.pdf?key=574ca863-1f09-466b-9ee2-9c705bfd248a",
         "_id": "10df63e04bf6db27ccfc40b7e6334fe3"
       },
       "source": {
@@ -3897,7 +4104,7 @@
         }
       ],
       "resume": {
-        "file_name": "2026_Sylvia_DeLaFuentes.pdf?key=77d9cf88-84d8-4f0d-b048-96ed31214593",
+        "file_name": "2026_Sylvia_DeLaFuentes.pdf?key=1a703ce5-52a2-46a4-9533-c3065b01b757",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/3db74267d584/resume",
         "error": false,
         "_id": "71113803c6b9c9e53c8d95b89b1500b8"
@@ -4158,7 +4365,7 @@
         }
       ],
       "resume": {
-        "file_name": "Nikita-Batic-Resume-2026.pdf?key=80688e7d-aba7-458e-88fd-237802af0d28",
+        "file_name": "Nikita-Batic-Resume-2026.pdf?key=6cba1e88-79ef-4305-84e0-6c5dda39882e",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/183c18c7ab6a/resume",
         "error": false,
         "_id": "e3cab89b3824d150b3b7555e6ba72932"
@@ -4436,7 +4643,7 @@
         }
       ],
       "resume": {
-        "file_name": "Jeanresume-4the-best-one1.pdf?key=b198f52a-595c-4a49-8d0d-55293def59dd",
+        "file_name": "Jeanresume-4the-best-one1.pdf?key=d83cda75-41bf-4c0f-a246-f1840b87a580",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/889b4e9eaacf/resume",
         "error": false,
         "_id": "2145c50ac482e0f81409dbff8b19c292"
@@ -4719,7 +4926,7 @@
         }
       ],
       "resume": {
-        "file_name": "Idil_Meric_Social_Media_Content_Producer_Resume.pdf?key=089b0575-228d-45de-b61e-d2b9bda92caf",
+        "file_name": "Idil_Meric_Social_Media_Content_Producer_Resume.pdf?key=17018259-1ad8-40eb-9c7e-c9cd485972de",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/cac27fd092d8/resume",
         "error": false,
         "_id": "a43f56eee6da9cc206e190798e4d4fc6"
@@ -4883,7 +5090,7 @@
         }
       ],
       "resume": {
-        "file_name": "Sharleen-Rivera-Resume.pdf?key=51703217-ba04-4e56-ae42-fd390889cf7b",
+        "file_name": "Sharleen-Rivera-Resume.pdf?key=8e88920a-3d71-4739-8bf1-5aad1fac9bb7",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/6f78d7694bf6/resume",
         "error": false,
         "_id": "1d8efcbc40242e08167c7313b5c0d78e"
@@ -5209,7 +5416,7 @@
         }
       ],
       "resume": {
-        "file_name": "Marilyn_Vega_Resume.pdf?key=892dab63-21b1-4519-b5e1-483094ee502c",
+        "file_name": "Marilyn_Vega_Resume.pdf?key=f7a61b22-d5d4-4413-a6ae-d927161c61ab",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/a1871d8ef85e/resume",
         "error": false,
         "_id": "f2e332f9c7fb1a70814424b49db79dd1"
@@ -5484,7 +5691,7 @@
         }
       ],
       "resume": {
-        "file_name": "Resume202606090955-3.pdf?key=f856dbb8-7216-49f6-b497-57615e80fab1",
+        "file_name": "Resume202606090955-3.pdf?key=a3888382-9964-44d0-8a6d-fdba7102e919",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/5a48aa42c76a/resume",
         "error": false,
         "_id": "ffd4307f62acde5fac4bc28843754199"
@@ -5701,7 +5908,7 @@
         }
       ],
       "resume": {
-        "file_name": "BrendaIribarren-Resume.pdf?key=159f840c-dbb7-42ef-8219-979ca1c68c8d",
+        "file_name": "BrendaIribarren-Resume.pdf?key=f4877f17-85ce-43f1-b9a5-f3e4e1e6dc43",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/a64444f41dfa/resume",
         "error": false,
         "_id": "c83a3ebe936ab0557cf48366d0fd6c92"
@@ -6114,7 +6321,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/8b5705125c42/resume",
-        "file_name": "1788974615680-ShaunMcCarthy.pdf?key=97b251ea-36bd-4650-b8bc-3fdd1cedb56b",
+        "file_name": "1788974615680-ShaunMcCarthy.pdf?key=6a5e3c39-d47a-4e92-bbe8-09a59f8f5b16",
         "_id": "aae96dbf8a6d8793d412a669f236cff5"
       },
       "source": {
@@ -6292,7 +6499,7 @@
         }
       ],
       "resume": {
-        "file_name": "Cherisse-Diaz-Resume.pdf?key=c00fc49d-c2a4-421e-9317-fee433b19e8b",
+        "file_name": "Cherisse-Diaz-Resume.pdf?key=fcdb07b5-74b2-42c8-a8fa-377b73834d87",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/c254c5781282/resume",
         "error": false,
         "_id": "cafce2024002a24e15c0aaa29d115459"
@@ -6670,7 +6877,7 @@
         }
       ],
       "resume": {
-        "file_name": "Alex_Rojas_Resume.pdf?key=e372eb2d-ec38-47e3-9b09-3521aacd39bf",
+        "file_name": "Alex_Rojas_Resume.pdf?key=63ec387a-732c-434f-8369-a20578bbc5a2",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/e8d3649f0fab/resume",
         "error": false,
         "_id": "b16407825d541233c5a24937c052e26c"
@@ -7062,7 +7269,7 @@
         }
       ],
       "resume": {
-        "file_name": "Daniela-Wittenberg-Resume-2026-1.pdf?key=21408746-689a-47e6-b99f-ff113c4f4753",
+        "file_name": "Daniela-Wittenberg-Resume-2026-1.pdf?key=dfb34adb-ae90-4dbb-a2c9-c1d17096db82",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/6cc6d41b0eb2/resume",
         "error": false,
         "_id": "511a622d2de3e8449353630b682f400b"
@@ -7338,7 +7545,7 @@
         }
       ],
       "resume": {
-        "file_name": "Jacqueline-Brown-Resume-2026.pdf?key=6cfa72bd-0912-4e07-86e8-3f9c4e214f13",
+        "file_name": "Jacqueline-Brown-Resume-2026.pdf?key=7ef62874-6688-428c-aa5b-46a22cf91ed2",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/a52aea9a0c7b/resume",
         "error": false,
         "_id": "ed8d0b32d677f59610fdce9a11f1e928"
@@ -7728,7 +7935,7 @@
         }
       ],
       "resume": {
-        "file_name": "Curriculum-Vitae-March-2026-Revised-3.pdf?key=1a1d91d7-9597-43d3-b7a7-f98f45a2f3b6",
+        "file_name": "Curriculum-Vitae-March-2026-Revised-3.pdf?key=682d9884-b67f-499f-a152-a699e821eee2",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/89fa9c244d56/resume",
         "error": false,
         "_id": "4a2d6edd948401346f40b701f95854e0"
@@ -7935,7 +8142,7 @@
         }
       ],
       "resume": {
-        "file_name": "Kaylee-Jenkins-Resume.pdf?key=68de75c0-d617-4b88-aa5f-7cf24104263f",
+        "file_name": "Kaylee-Jenkins-Resume.pdf?key=67319af2-6cb8-40fe-9cf6-45e2885bcd7a",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/6441669d390d/resume",
         "error": false,
         "_id": "7f12f7f648403dfbaaeedd19658ba7bc"
@@ -8229,7 +8436,7 @@
         }
       ],
       "resume": {
-        "file_name": "Yenired_Gonzalez_CV.pdf?key=72f2ac00-dc54-44c3-b351-f0de3cd0bad0",
+        "file_name": "Yenired_Gonzalez_CV.pdf?key=e1ea7bc5-595f-493c-affc-ddb71d363046",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/8f28f6d6e21e/resume",
         "error": false,
         "_id": "d49d960a1d9d7c300ed565bb6b5dfed5"
@@ -8583,7 +8790,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/24b69d625217/resume",
-        "file_name": "1789410567416-CiaraMyersResume.pdf?key=493d6bc8-b46b-4994-8160-e14bfa059417",
+        "file_name": "1789410567416-CiaraMyersResume.pdf?key=bc896e8a-b026-42ba-9ae8-e405ffc6a991",
         "_id": "1c90cdf465bc969fbe1e1b39f36ecd57"
       },
       "social_profiles": [
@@ -8963,7 +9170,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/108e99c5dd5c/resume",
-        "file_name": "1789915811161-AprilAgostini.pdf?key=7e21c489-bb43-4e82-93e6-2b99db0b8e93",
+        "file_name": "1789915811161-AprilAgostini.pdf?key=1ddcb05e-f0ec-4428-966b-52815c7316f1",
         "_id": "f44605d5ae8d20c971041a09ae501595"
       },
       "source": {
@@ -9216,7 +9423,7 @@
       "resume": {
         "_id": "a81130a15bb87cd7ad2e3de71f62397a",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/f4df59ecd454/resume",
-        "file_name": "AM-20Resume-202026.pdf?key=3f8f192b-0a62-4755-8cd3-485b8167fd69"
+        "file_name": "AM-20Resume-202026.pdf?key=be7df89d-1304-4e38-acde-62498e796756"
       },
       "stage": {
         "id": 1788361552114,
@@ -9414,7 +9621,7 @@
       },
       "phone_number": "9546466616",
       "resume": {
-        "file_name": "JP..pdf?key=c63b7d4f-4251-4fd1-96cf-bf8ff7990b3a",
+        "file_name": "JP..pdf?key=7d1cce1a-b5d6-417f-8d27-19484312bd33",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/dc874d5cb68d/resume",
         "error": false,
         "_id": "bbbadb8a28a35eb431bc331dc5534a75"
@@ -9565,7 +9772,7 @@
         }
       ],
       "resume": {
-        "file_name": "Tamra-W.-Resume-9-7-2026.pdf?key=06fead42-e72e-4201-8c99-11a451a3cb49",
+        "file_name": "Tamra-W.-Resume-9-7-2026.pdf?key=62be37b9-c687-40bf-bcbf-9d31cb7e148a",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/49de1a9a04cd/resume",
         "error": false,
         "_id": "c6aa63b849597e5c6980cb7cdf6d5980"
@@ -9836,7 +10043,7 @@
         }
       ],
       "resume": {
-        "file_name": "Willinda_Kavrik_Resume.pdf?key=1e3e2953-f5e2-48c1-8ac3-29f4ebfded72",
+        "file_name": "Willinda_Kavrik_Resume.pdf?key=26d5c16c-e259-47c1-ad68-bf0b2a031b36",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/9303edb5dcae/resume",
         "error": false,
         "_id": "a28c2d5f88bc73e2212bc02e9d915df7"
@@ -10359,7 +10566,7 @@
         }
       ],
       "resume": {
-        "file_name": "Mrs.Ashley-Polydor-Resume.pdf?key=fad3a5fd-331d-46da-a28d-fedd233f7f54",
+        "file_name": "Mrs.Ashley-Polydor-Resume.pdf?key=829b0914-f74c-43da-89a5-f51d954c3a09",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/a26af7456f82/resume",
         "error": false,
         "_id": "12908bdc063e4aacf6be3f1660f006fc"
@@ -10731,7 +10938,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/0622cbbf0415/resume",
-        "file_name": "1788563787587-AimeeSanders.pdf?key=e3809e6c-dbee-437e-a4ef-326a3938cc07"
+        "file_name": "1788563787587-AimeeSanders.pdf?key=4becca0d-a933-4f80-bc61-03faa0cf54c5"
       },
       "source": {
         "id": "ziprecruiter",
@@ -11023,7 +11230,7 @@
       ],
       "resume": {
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/8be56c05c91e/resume",
-        "file_name": "1787986168430-LeylaEskinovaResumeManager.pdf?key=b7161331-d60e-4dbd-935e-3a3a6ff4f6b4",
+        "file_name": "1787986168430-LeylaEskinovaResumeManager.pdf?key=596c00ab-ca65-431a-ab38-f3f4b55ba651",
         "_id": "d23745617b0a0761445f8027ad984dce"
       },
       "source": {
@@ -11169,7 +11376,7 @@
       },
       "phone_number": "7544224932",
       "resume": {
-        "file_name": "ABA-Resume.pdf?key=e0285ae6-7029-4ca7-b03a-4922e4f4770e",
+        "file_name": "ABA-Resume.pdf?key=30fb98d5-8c13-4781-9033-73a320571dbf",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/066fa8a486aa/resume",
         "error": false,
         "_id": "297ee2952ebf3171b5471a33d57955c5"
@@ -11317,7 +11524,7 @@
       },
       "phone_number": "3475677756",
       "resume": {
-        "file_name": "Charnee-Henry-Resume-2026-RU.pdf?key=4df7e47c-0bdd-4c10-a74f-934c6cee6d64",
+        "file_name": "Charnee-Henry-Resume-2026-RU.pdf?key=f920c77a-45cd-4760-aec1-7bc90d0c6adb",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/05fe220a7690/resume",
         "error": false,
         "_id": "8d6be5fd5e65351c4a7ca4268b7d5766"
@@ -11496,7 +11703,7 @@
       },
       "phone_number": "9547783488",
       "resume": {
-        "file_name": "Tamar-Gerber-Resume.pdf?key=c3e7ae3d-97c6-4e9a-a137-da5999ac5036",
+        "file_name": "Tamar-Gerber-Resume.pdf?key=bd962017-3621-4646-b262-ec4d3bc23414",
         "url": "https://api.breezy.hr/v3/company/c08ef698bd78/position/2ffecbf54808/candidate/9e26e23c6abc/resume",
         "error": false,
         "_id": "36f9402e6096061b3afcd74586ed7bb4"
